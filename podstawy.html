@@ -1,0 +1,2119 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Wprowadzenie do języka programowania Python 2.7 na podstawie przykładów">
+      
+      
+        <meta name="author" content="Serge Tahé">
+      
+      
+        <link rel="canonical" href="https://stahe.github.io/pl-python2.7-mars-2012/podstawy.html">
+      
+      
+        <link rel="prev" href="instalacja-interpretera-jezyka-python.html">
+      
+      
+        <link rel="next" href="cwiczenie-praktyczne---impots.html">
+      
+      
+        
+      
+      
+      <link rel="icon" href="assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.0">
+    
+    
+      
+        <title>3. Podstawy - Wprowadzenie do języka programowania Python 2.7 na podstawie przykładów</title>
+      
+    
+    
+      <link rel="stylesheet" href="assets/stylesheets/main.618322db.min.css">
+      
+        
+        <link rel="stylesheet" href="assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="stylesheets/focus.css">
+    
+      <link rel="stylesheet" href="stylesheets/bidi.css">
+    
+    <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-EBZC3JVJNR"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    var siteName = "Wprowadzenie do języka programowania Python 2.7 na podstawie przykładów";
+    gtag('config', 'G-EBZC3JVJNR', {
+        'page_title': siteName
+    });
+  </script>
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="purple">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#3-podstawy" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="index.html" title="Wprowadzenie do języka programowania Python 2.7 na podstawie przykładów" class="md-header__button md-logo" aria-label="Wprowadzenie do języka programowania Python 2.7 na podstawie przykładów" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Wprowadzenie do języka programowania Python 2.7 na podstawie przykładów
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              3. Podstawy
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="purple"  aria-label="Przełącz na tryb ciemny"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Przełącz na tryb ciemny" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="blue" data-md-color-accent="purple"  aria-label="Przełącz na tryb jasny"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Przełącz na tryb jasny" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://stahe.github.io/pl-python2.7-mars-2012" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--integrated" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="index.html" title="Wprowadzenie do języka programowania Python 2.7 na podstawie przykładów" class="md-nav__button md-logo" aria-label="Wprowadzenie do języka programowania Python 2.7 na podstawie przykładów" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Wprowadzenie do języka programowania Python 2.7 na podstawie przykładów
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://stahe.github.io/pl-python2.7-mars-2012" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Witamy
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="przedmowa.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Przedmowa
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="instalacja-interpretera-jezyka-python.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Instalacja interpretera języka Python
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Podstawy
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="podstawy.html" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Podstawy
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#31-przykadowy-program-w-jezyku-python" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1. Przykładowy program w języku Python
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#32-zmiany-typow" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2. Zmiany typów
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#33-zakres-zmiennych" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.3. Zakres zmiennych
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#34-listy-krotki-i-sowniki" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.4. Listy, krotki i słowniki
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3.4. Listy, krotki i słowniki">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#341-listy-jednowymiarowe" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.4.1. Listy jednowymiarowe
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#342-sownik" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.4.2. Słownik
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#343-krotki" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.4.3. Krotki
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#344-listy-wielowymiarowe" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.4.4. Listy wielowymiarowe
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#345-powiazania-miedzy-ancuchami-a-listami" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.4.5. Powiązania między łańcuchami a listami
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#35-wyrazenia-regularne" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.5. Wyrażenia regularne
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#36-sposob-przekazywania-parametrow-funkcji" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.6. Sposób przekazywania parametrów funkcji
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#37-pliki-tekstowe" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.7. Pliki tekstowe
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="cwiczenie-praktyczne---impots.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. Ćwiczenie praktyczne – [IMPOTS]
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="klasy-i-obiekty.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. Klasy i obiekty
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="wyjatki.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6. Wyjątki
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="architektura-warstwowa-i-programowanie-za-pomoca-interfejsow.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    7. Architektura warstwowa i programowanie za pomocą interfejsów
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="cwiczenie-praktyczne---impots-z-architektura-warstwowa-.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    8. Ćwiczenie praktyczne – [IMPOTS] z architekturą warstwową 
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="korzystanie-z-sgbd-mysql.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    9. Korzystanie z SGBD MySQL
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="cwiczenie-impots-z-mysql.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    10. Ćwiczenie [IMPOTS] z MySQL
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="funkcje-sieciowe-w-jezyku-python.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    11. Funkcje sieciowe w języku Python
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="uslugi-internetowe-w-jezyku-python.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    12. Usługi internetowe w języku Python
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="cwiczenie-impots-z-wykorzystaniem-uslugi-web.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    13. Ćwiczenie [IMPOTS] z wykorzystaniem usługi WEB
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="przetwarzanie-dokumentow-xml.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    14. Przetwarzanie dokumentów XML
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="cwiczenie-impots-z-xml.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    15. Ćwiczenie [IMPOTS] z XML
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<p><span id="refheading382422423505" name="refheading382422423505" class="odt-bookmark-anchor"></span></p>
+<h1 id="3-podstawy">3. <span style="color: #365f91">Podstawy</span></h1>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000000BB000001360E270CD9.png" width="131" height="217" style="display:inline-block; margin:4px;width:3.461cm;height:5.74cm;" class="odt-zoomable" data-zoom-src="images/10000000000000BB000001360E270CD9.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;">&nbsp;</td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;">&nbsp;</td></tr></table>
+
+<p><span id="refheading382442423505" name="refheading382442423505" class="odt-bookmark-anchor"></span></p>
+<h2 id="31-przykadowy-program-w-jezyku-python">3.1. <span style="color: #4f81bd">Przykładowy program w języku Python</span></h2>
+<p>Poniżej znajduje się program przedstawiający podstawowe cechy języka Python.</p>
+<hr style="border:0; border-top:0.99pt solid #000000; margin:0.75em 0;" data-odt-border="top" />
+<div style="margin:0 0 0.75em 0; background-color:#e6e6e6; padding:0.35em 0.6em">Program (bases_01)</div>
+
+<hr style="border:0; border-top:0.99pt solid #000000; margin:0.75em 0;" data-odt-border="bottom" />
+
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
+<span class="odt-code-line"><span class="odt-code-line-content"># -*- coding=utf-8 -*-</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># ----------------------------------</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span> affiche<span style="color:#008080">(</span>chaine<span style="color:#008080">):</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    # wyświetla ciąg znaków</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">print</span> <span style="color:#a31515">&quot;chaine=%s&quot;</span> <span style="color:#008080">%</span> <span style="color:#008080">(</span>chaine<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># ----------------------------------</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span> afficheType<span style="color:#008080">(</span>variable<span style="color:#008080">):</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    # wyświetla typ zmiennej</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">print</span> <span style="color:#a31515">&quot;type[%s]=%s&quot;</span> <span style="color:#008080">%</span> <span style="color:#008080">(</span>variable<span style="color:#008080">,</span>type<span style="color:#008080">(</span>variable<span style="color:#008080">))</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># ----------------------------------</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span> f1<span style="color:#008080">(</span>param<span style="color:#008080">):</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    # dodaje 10 do parametru</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">return</span> param<span style="color:#008080">+</span>10</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># ----------------------------------</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span> f2<span style="color:#008080">():</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    # zwraca 3 wartości</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">return</span> <span style="color:#008080">(</span><span style="color:#a31515">&quot;un&quot;</span><span style="color:#008080">,</span>0<span style="color:#008080">,</span>100<span style="color:#008080">);</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># -------------------------------- program główny ------------------------------------</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># to jest komentarz</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># zmienna użyta bez zadeklarowania</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">nom<span style="color:#008080">=</span><span style="color:#a31515">&quot;dupont&quot;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># wyświetlanie na ekranie</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">print</span> <span style="color:#a31515">&quot;nom=%s&quot;</span> <span style="color:#008080">%</span> <span style="color:#008080">(</span>nom<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># lista zawierająca elementy różnych typów</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">liste<span style="color:#008080">=[</span><span style="color:#a31515">&quot;un&quot;</span><span style="color:#008080">,</span><span style="color:#a31515">&quot;deux&quot;</span><span style="color:#008080">,</span>3<span style="color:#008080">,</span>4<span style="color:#008080">]</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># liczba elementów</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">n<span style="color:#008080">=</span>len<span style="color:#008080">(</span>liste<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># pętla</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">for</span> i <span style="color:#0000ff">in</span> range<span style="color:#008080">(</span>n<span style="color:#008080">):</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#0000ff">print</span> <span style="color:#a31515">&quot;liste[%d]=%s&quot;</span> <span style="color:#008080">%</span> <span style="color:#008080">(</span>i<span style="color:#008080">,</span>liste<span style="color:#008080">[</span>i<span style="color:#008080">])</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># inicjalizacja dwóch zmiennych za pomocą krotki</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">(</span>chaine1<span style="color:#008080">,</span>chaine2<span style="color:#008080">)=(</span><span style="color:#a31515">&quot;chaine1&quot;</span><span style="color:#008080">,</span><span style="color:#a31515">&quot;chaine2&quot;</span><span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># konkatenacja dwóch ciągów znaków</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">chaine3<span style="color:#008080">=</span>chaine1<span style="color:#008080">+</span>chaine2</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># wyświetlenie wyniku</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">print</span> <span style="color:#a31515">&quot;[%s,%s,%s]&quot;</span> <span style="color:#008080">%</span> <span style="color:#008080">(</span>chaine1<span style="color:#008080">,</span>chaine2<span style="color:#008080">,</span>chaine3<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># użycie funkcji</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">affiche<span style="color:#008080">(</span>chaine1<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># typ zmiennej może być znany</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">afficheType<span style="color:#008080">(</span>n<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">afficheType<span style="color:#008080">(</span>chaine1<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">afficheType<span style="color:#008080">(</span>liste<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># typ zmiennej może ulec zmianie w trakcie wykonywania</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">n<span style="color:#008080">=</span><span style="color:#a31515">&quot;a change&quot;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">afficheType<span style="color:#008080">(</span>n<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># funkcja może zwracać wynik</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">res1<span style="color:#008080">=</span>f1<span style="color:#008080">(</span>4<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">print</span> <span style="color:#a31515">&quot;res1=%s&quot;</span> <span style="color:#008080">%</span> <span style="color:#008080">(</span>res1<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># funkcja może zwracać listę wartości</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">(</span>res1<span style="color:#008080">,</span>res2<span style="color:#008080">,</span>res3<span style="color:#008080">)=</span>f2<span style="color:#008080">()</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">print</span> <span style="color:#a31515">&quot;(res1,res2,res3)=[%s,%s,%s]&quot;</span> <span style="color:#008080">%</span> <span style="color:#008080">(</span>res1<span style="color:#008080">,</span>res2<span style="color:#008080">,</span>res3<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># wartości te można by zapisać w zmiennej</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">liste<span style="color:#008080">=</span>f2<span style="color:#008080">()</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">for</span> i <span style="color:#0000ff">in</span> range<span style="color:#008080">(</span>len<span style="color:#008080">(</span>liste<span style="color:#008080">)):</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">print</span> <span style="color:#a31515">&quot;liste[%s]=%s&quot;</span> <span style="color:#008080">%</span> <span style="color:#008080">(</span>i<span style="color:#008080">,</span> liste<span style="color:#008080">[</span>i<span style="color:#008080">])</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># testy</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">for</span> i <span style="color:#0000ff">in</span> range<span style="color:#008080">(</span>len<span style="color:#008080">(</span>liste<span style="color:#008080">)):</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    # wyświetla tylko ciągi znaków</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">if</span> <span style="color:#008080">(</span>type<span style="color:#008080">(</span>liste<span style="color:#008080">[</span>i<span style="color:#008080">])==</span><span style="color:#a31515">&quot;str&quot;</span><span style="color:#008080">):</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">print</span> <span style="color:#a31515">&quot;liste[%s]=%s&quot;</span> <span style="color:#008080">%</span> <span style="color:#008080">(</span>i<span style="color:#008080">,</span>liste<span style="color:#008080">[</span>i<span style="color:#008080">])</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># kolejne testy</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">for</span> i <span style="color:#0000ff">in</span> range<span style="color:#008080">(</span>len<span style="color:#008080">(</span>liste<span style="color:#008080">)):</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    # wyświetla tylko liczby całkowite większe niż 10</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">if</span> <span style="color:#008080">(</span>type<span style="color:#008080">(</span>liste<span style="color:#008080">[</span>i<span style="color:#008080">])==</span><span style="color:#a31515">&quot;int&quot;</span> <span style="color:#0000ff">and</span> liste<span style="color:#008080">[</span>i<span style="color:#008080">]&gt;</span>10<span style="color:#008080">):</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">print</span> <span style="color:#a31515">&quot;liste[%s]=%s&quot;</span> <span style="color:#008080">%</span> <span style="color:#008080">(</span>i<span style="color:#008080">,</span>liste<span style="color:#008080">[</span>i<span style="color:#008080">])</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># pętla while</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">liste<span style="color:#008080">=(</span>8<span style="color:#008080">,</span>5<span style="color:#008080">,</span>0<span style="color:#008080">,-</span>2<span style="color:#008080">,</span>3<span style="color:#008080">,</span>4<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">i<span style="color:#008080">=</span>0</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">somme<span style="color:#008080">=</span>0</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">while</span><span style="color:#008080">(</span>i<span style="color:#008080">&lt;</span>len<span style="color:#008080">(</span>liste<span style="color:#008080">)</span> <span style="color:#0000ff">and</span> liste<span style="color:#008080">[</span>i<span style="color:#008080">]&gt;</span>0<span style="color:#008080">):</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">print</span> <span style="color:#a31515">&quot;liste[%s]=%s&quot;</span> <span style="color:#008080">%</span> <span style="color:#008080">(</span>i<span style="color:#008080">,</span>liste<span style="color:#008080">[</span>i<span style="color:#008080">])</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    somme+=liste[i] #suma = suma + t[i]</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    i+=1 #i = i + 1</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">print</span> <span style="color:#a31515">&quot;somme=%s&quot;</span> <span style="color:#008080">%</span> <span style="color:#008080">(</span>somme<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># koniec programu</span></span>
+</code></pre></div>
+
+<p>Uwaga:</p>
+<ul>
+<li>wiersz 1: specjalny komentarz służący do zadeklarowania typu kodowania skryptu, w tym przypadku UTF-8. Zależy to od używanego edytora tekstu. Tutaj w programie Notepad++:</li>
+</ul>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000000E2000000E7CF458DBC.png" width="158" height="162" style="display:inline-block; margin:4px;width:4.189cm;height:4.279cm;" class="odt-zoomable" data-zoom-src="images/10000000000000E2000000E7CF458DBC.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;">&nbsp;</td></tr></table>
+
+<ul>
+<li>wiersz 4: słowo kluczowe <strong>def</strong> definiuje funkcję;</li>
+<li>wiersze 5–6: treść funkcji. Jest ona wcięta w prawo o jeden tabulator. To właśnie to wcięcie w połączeniu ze znakiem <strong>„:”</strong> w instrukcji <em>def</em> określa treść funkcji. Dotyczy to wszystkich instrukcji zawierających treść: <em>if, else, while, for, try, except;</em></li>
+<li>wiersz 12: Python wewnętrznie zarządza typami zmiennych. Typ zmiennej można sprawdzić za pomocą funkcji <em>type(variable),</em> która zwraca zmienną typu <em>„type</em>”. Wyrażenie <em>„%s” % (type(zmienna))</em> to ciąg znaków reprezentujący typ zmiennej;</li>
+<li>wiersz 25: program główny. Znajduje się on po zdefiniowaniu wszystkich funkcji skryptu. Jego treść nie jest wcięta;</li>
+<li>wiersz 28: w języku Python nie deklaruje się zmiennych. Python rozróżnia wielkość liter. Zmienna <em>Nom</em> różni się od zmiennej <em>nom</em>. Ciąg znaków można ująć w cudzysłowy „” lub apostrofy &#x27;. Można więc zapisać &#x27;dupont&#x27; lub „dupont”;</li>
+<li>wiersz 31: wyrażenie <em>„xxxx%syyyy%szzzz” % (</em><strong><em>100</em></strong><em>,</em> <strong><em>200</em></strong><em>)</em> to ciąg znaków <em>&quot;xxxx100yyy200szzzz&quot;</em>, w którym każde <strong>%s</strong> zostało zastąpione elementem krotki. <strong>%s</strong> to format wyświetlania ciągów znaków. Istnieją również inne formaty;</li>
+<li>wiersz 34: istnieje różnica między <strong>krotką</strong> (1,2,3) (zwróć uwagę na nawiasy) a <strong>listą</strong> [1,2,3] (zwróć uwagę na nawiasy kątowe). Krotka jest niezmienna, podczas gdy lista jest zmienna. W obu przypadkach element o numerze i jest oznaczony jako [i];</li>
+<li>wiersz 40: <em>range(n)</em> to krotka (0,1,2,...,n-1);</li>
+<li>wiersz 74: <em>len(var)</em> to liczba elementów zbioru <em>var</em> (krotka, lista, słownik itp.);</li>
+<li>wiersz 86: pozostałe operatory boolowskie to <em>or</em> i <em>not</em>.</li>
+</ul>
+<p>Wyniki wyświetlane na ekranie są następujące:</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-0-1"> 1</a></span>
+<span class="normal"><a href="#__codelineno-0-2"> 2</a></span>
+<span class="normal"><a href="#__codelineno-0-3"> 3</a></span>
+<span class="normal"><a href="#__codelineno-0-4"> 4</a></span>
+<span class="normal"><a href="#__codelineno-0-5"> 5</a></span>
+<span class="normal"><a href="#__codelineno-0-6"> 6</a></span>
+<span class="normal"><a href="#__codelineno-0-7"> 7</a></span>
+<span class="normal"><a href="#__codelineno-0-8"> 8</a></span>
+<span class="normal"><a href="#__codelineno-0-9"> 9</a></span>
+<span class="normal"><a href="#__codelineno-0-10">10</a></span>
+<span class="normal"><a href="#__codelineno-0-11">11</a></span>
+<span class="normal"><a href="#__codelineno-0-12">12</a></span>
+<span class="normal"><a href="#__codelineno-0-13">13</a></span>
+<span class="normal"><a href="#__codelineno-0-14">14</a></span>
+<span class="normal"><a href="#__codelineno-0-15">15</a></span>
+<span class="normal"><a href="#__codelineno-0-16">16</a></span>
+<span class="normal"><a href="#__codelineno-0-17">17</a></span>
+<span class="normal"><a href="#__codelineno-0-18">18</a></span>
+<span class="normal"><a href="#__codelineno-0-19">19</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1"></a>nom=dupont
+<a id="__codelineno-0-2" name="__codelineno-0-2"></a>liste[0]=un
+<a id="__codelineno-0-3" name="__codelineno-0-3"></a>liste[1]=deux
+<a id="__codelineno-0-4" name="__codelineno-0-4"></a>liste[2]=3
+<a id="__codelineno-0-5" name="__codelineno-0-5"></a>liste[3]=4
+<a id="__codelineno-0-6" name="__codelineno-0-6"></a>[chaine1,chaine2,chaine1chaine2]
+<a id="__codelineno-0-7" name="__codelineno-0-7"></a>chaine=chaine1
+<a id="__codelineno-0-8" name="__codelineno-0-8"></a>type[4]=&lt;type &#39;int&#39;&gt;
+<a id="__codelineno-0-9" name="__codelineno-0-9"></a>type[chaine1]=&lt;type &#39;str&#39;&gt;
+<a id="__codelineno-0-10" name="__codelineno-0-10"></a>type[[&#39;un&#39;, &#39;deux&#39;, 3, 4]]=&lt;type &#39;list&#39;&gt;
+<a id="__codelineno-0-11" name="__codelineno-0-11"></a>type[a change]=&lt;type &#39;str&#39;&gt;
+<a id="__codelineno-0-12" name="__codelineno-0-12"></a>res1=14
+<a id="__codelineno-0-13" name="__codelineno-0-13"></a>(res1,res2,res3)=[un,0,100]
+<a id="__codelineno-0-14" name="__codelineno-0-14"></a>liste[0]=un
+<a id="__codelineno-0-15" name="__codelineno-0-15"></a>liste[1]=0
+<a id="__codelineno-0-16" name="__codelineno-0-16"></a>liste[2]=100
+<a id="__codelineno-0-17" name="__codelineno-0-17"></a>liste[0]=8
+<a id="__codelineno-0-18" name="__codelineno-0-18"></a>liste[1]=5
+<a id="__codelineno-0-19" name="__codelineno-0-19"></a>somme=13
+</code></pre></div></td></tr></table></div>
+<p><span id="refheading37512891295936" name="refheading37512891295936" class="odt-bookmark-anchor"></span></p>
+<h2 id="32-zmiany-typow">3.2. <span style="color: #4f81bd">Zmiany typów</span></h2>
+<p>W tym miejscu skupiamy się na zmianach typów danych typu <strong>str</strong> (ciąg znaków), <strong>int</strong> (liczba całkowita), <strong>float</strong> (liczba zmiennoprzecinkowa) oraz <strong>bool</strong> (wartość logiczna).</p>
+<hr style="border:0; border-top:0.99pt solid #000000; margin:0.75em 0;" data-odt-border="top" />
+<div style="margin:0 0 0.75em 0; background-color:#e6e6e6; padding:0.35em 0.6em">Program (bases_01b)</div>
+
+<hr style="border:0; border-top:0.99pt solid #000000; margin:0.75em 0;" data-odt-border="bottom" />
+
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-markdown">
+<span class="odt-code-line"><span class="odt-code-line-content"># -*- coding=utf-8 -*-</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># zmiany typu</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># int --&gt; str, float, bool</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">x<span style="color:#008080">=</span>4</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">print</span> x<span style="color:#008080">,</span> type<span style="color:#008080">(</span>x<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">x<span style="color:#008080">=</span>str<span style="color:#008080">(</span>4<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">print</span> x<span style="color:#008080">,</span> type<span style="color:#008080">(</span>x<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">x<span style="color:#008080">=</span>float<span style="color:#008080">(</span>4<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">print</span> x<span style="color:#008080">,</span> type<span style="color:#008080">(</span>x<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">x<span style="color:#008080">=</span>bool<span style="color:#008080">(</span>4<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">print</span> x<span style="color:#008080">,</span> type<span style="color:#008080">(</span>x<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># bool → int, float, str</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">x<span style="color:#008080">=</span>True</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">print</span> x<span style="color:#008080">,</span> type<span style="color:#008080">(</span>x<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">x<span style="color:#008080">=</span>int<span style="color:#008080">(</span>True<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">print</span> x<span style="color:#008080">,</span> type<span style="color:#008080">(</span>x<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">x<span style="color:#008080">=</span>float<span style="color:#008080">(</span>True<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">print</span> x<span style="color:#008080">,</span> type<span style="color:#008080">(</span>x<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">x<span style="color:#008080">=</span>str<span style="color:#008080">(</span>True<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">print</span> x<span style="color:#008080">,</span> type<span style="color:#008080">(</span>x<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># str → int, float, bool</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">x<span style="color:#008080">=</span><span style="color:#a31515">&quot;4&quot;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">print</span> x<span style="color:#008080">,</span> type<span style="color:#008080">(</span>x<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">x<span style="color:#008080">=</span>int<span style="color:#008080">(</span><span style="color:#a31515">&quot;4&quot;</span><span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">print</span> x<span style="color:#008080">,</span> type<span style="color:#008080">(</span>x<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">x<span style="color:#008080">=</span>float<span style="color:#008080">(</span><span style="color:#a31515">&quot;4&quot;</span><span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">print</span> x<span style="color:#008080">,</span> type<span style="color:#008080">(</span>x<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">x<span style="color:#008080">=</span>bool<span style="color:#008080">(</span><span style="color:#a31515">&quot;4&quot;</span><span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">print</span> x<span style="color:#008080">,</span> type<span style="color:#008080">(</span>x<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># float → str, int, bool</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">x<span style="color:#008080">=</span>4.32</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">print</span> x<span style="color:#008080">,</span> type<span style="color:#008080">(</span>x<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">x<span style="color:#008080">=</span>str<span style="color:#008080">(</span>4.32<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">print</span> x<span style="color:#008080">,</span> type<span style="color:#008080">(</span>x<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">x<span style="color:#008080">=</span>int<span style="color:#008080">(</span>4.32<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">print</span> x<span style="color:#008080">,</span> type<span style="color:#008080">(</span>x<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">x<span style="color:#008080">=</span>bool<span style="color:#008080">(</span>4.32<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">print</span> x<span style="color:#008080">,</span> type<span style="color:#008080">(</span>x<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># obsługa błędów związanych ze zmianą typu</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">try</span><span style="color:#008080">:</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    x<span style="color:#008080">=</span>int<span style="color:#008080">(</span><span style="color:#a31515">&quot;abc&quot;</span><span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">print</span> x<span style="color:#008080">,</span> type<span style="color:#008080">(</span>x<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">except</span> ValueError<span style="color:#008080">,</span> erreur<span style="color:#008080">:</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">print</span> erreur</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># różne przypadki typu bool</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">x<span style="color:#008080">=</span>bool<span style="color:#008080">(</span><span style="color:#a31515">&quot;abc&quot;</span><span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">print</span> x<span style="color:#008080">,</span> type<span style="color:#008080">(</span>x<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">x<span style="color:#008080">=</span>bool<span style="color:#008080">(</span><span style="color:#a31515">&quot;&quot;</span><span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">print</span> x<span style="color:#008080">,</span> type<span style="color:#008080">(</span>x<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">x<span style="color:#008080">=</span>bool<span style="color:#008080">(</span>0<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">print</span> x<span style="color:#008080">,</span> type<span style="color:#008080">(</span>x<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">x<span style="color:#008080">=</span>None</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">print</span> x<span style="color:#008080">,</span> type<span style="color:#008080">(</span>x<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">x<span style="color:#008080">=</span>bool<span style="color:#008080">(</span>None<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">print</span> x<span style="color:#008080">,</span> type<span style="color:#008080">(</span>x<span style="color:#008080">)</span></span></span>
+</code></pre></div>
+
+<p>Możliwych jest wiele zmian typów. Niektóre z nich mogą zakończyć się niepowodzeniem, jak na przykład te w wierszach 45–49, gdzie próbuje się przekształcić ciąg znaków „abc” w liczbę całkowitą. Błąd ten został obsłużony za pomocą struktury <em>try</em> / <em>except</em>. Ogólny kształt tej struktury jest następujący:</p>
+<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">try</span>:</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    actions</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">except</span> Exception, Message:</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    actions</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">finally</span>:</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    actions</span></span>
+</code></pre></div>
+
+<p>Jeśli którekolwiek z działań w <strong>bloku try</strong> wygeneruje wyjątek (zgłosi błąd), następuje natychmiastowe przejście do klauzuli <strong>except</strong>. Jeśli działania w <strong>bloku try</strong> nie wygenerują wyjątku, klauzula <strong>except</strong> jest pomijana. Atrybuty <em>Exception</em> i <em>Message</em> instrukcji <em>except</em> są opcjonalne. Gdy są obecne, <em>Exception</em> określa typ wyjątku przechwyconego przez instrukcję <em>except</em>, a <em>Message</em> zawiera komunikat o błędzie związany z wyjątkiem. Może występować wiele instrukcji <em>except</em>, jeśli chce się obsługiwać różne typy wyjątków w tej samej instrukcji <em>try</em>.</p>
+<p>Instrukcja <em>finally</em> jest opcjonalna. Jeśli występuje, działania określone w instrukcji <em>finally</em> są <strong>zawsze wykonywane, niezależnie od tego, czy wystąpił wyjątek, czy nie</strong>.</p>
+<p>Do kwestii wyjątków powrócimy nieco później.</p>
+<p>Wiersze 52–61 przedstawiają różne próby przekształcenia danych typu <em>str</em>, <em>int</em>, <em>float</em>, <em>NoneType</em> na wartości logiczne. Jest to zawsze możliwe. Zasady są następujące:</p>
+<ul>
+<li><strong>bool(int i)</strong> ma wartość <em>False,</em> jeśli i wynosi 0, a <em>True</em> we wszystkich pozostałych przypadkach;</li>
+<li><strong>bool(float f)</strong> ma wartość <em>False,</em> jeśli f wynosi 0,0, a <em>True</em> we wszystkich pozostałych przypadkach;</li>
+<li><strong>Funkcja bool(str łańcuch)</strong> zwraca wartość <em>False,</em> jeśli łańcuch ma 0 znaków, a <em>True</em> we wszystkich pozostałych przypadkach;</li>
+<li><strong>bool(None)</strong> ma wartość False. <strong>None</strong> to wartość specjalna oznaczająca, że zmienna istnieje, ale nie ma wartości.</li>
+</ul>
+<p>Wyniki wyświetlane na ekranie są następujące:</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-1-1"> 1</a></span>
+<span class="normal"><a href="#__codelineno-1-2"> 2</a></span>
+<span class="normal"><a href="#__codelineno-1-3"> 3</a></span>
+<span class="normal"><a href="#__codelineno-1-4"> 4</a></span>
+<span class="normal"><a href="#__codelineno-1-5"> 5</a></span>
+<span class="normal"><a href="#__codelineno-1-6"> 6</a></span>
+<span class="normal"><a href="#__codelineno-1-7"> 7</a></span>
+<span class="normal"><a href="#__codelineno-1-8"> 8</a></span>
+<span class="normal"><a href="#__codelineno-1-9"> 9</a></span>
+<span class="normal"><a href="#__codelineno-1-10">10</a></span>
+<span class="normal"><a href="#__codelineno-1-11">11</a></span>
+<span class="normal"><a href="#__codelineno-1-12">12</a></span>
+<span class="normal"><a href="#__codelineno-1-13">13</a></span>
+<span class="normal"><a href="#__codelineno-1-14">14</a></span>
+<span class="normal"><a href="#__codelineno-1-15">15</a></span>
+<span class="normal"><a href="#__codelineno-1-16">16</a></span>
+<span class="normal"><a href="#__codelineno-1-17">17</a></span>
+<span class="normal"><a href="#__codelineno-1-18">18</a></span>
+<span class="normal"><a href="#__codelineno-1-19">19</a></span>
+<span class="normal"><a href="#__codelineno-1-20">20</a></span>
+<span class="normal"><a href="#__codelineno-1-21">21</a></span>
+<span class="normal"><a href="#__codelineno-1-22">22</a></span>
+<span class="normal"><a href="#__codelineno-1-23">23</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1"></a>4 &lt;type &#39;int&#39;&gt;
+<a id="__codelineno-1-2" name="__codelineno-1-2"></a>4 &lt;type &#39;str&#39;&gt;
+<a id="__codelineno-1-3" name="__codelineno-1-3"></a>4.0 &lt;type &#39;float&#39;&gt;
+<a id="__codelineno-1-4" name="__codelineno-1-4"></a>True &lt;type &#39;bool&#39;&gt;
+<a id="__codelineno-1-5" name="__codelineno-1-5"></a>True &lt;type &#39;bool&#39;&gt;
+<a id="__codelineno-1-6" name="__codelineno-1-6"></a>1 &lt;type &#39;int&#39;&gt;
+<a id="__codelineno-1-7" name="__codelineno-1-7"></a>1.0 &lt;type &#39;float&#39;&gt;
+<a id="__codelineno-1-8" name="__codelineno-1-8"></a>True &lt;type &#39;str&#39;&gt;
+<a id="__codelineno-1-9" name="__codelineno-1-9"></a>4 &lt;type &#39;str&#39;&gt;
+<a id="__codelineno-1-10" name="__codelineno-1-10"></a>4 &lt;type &#39;int&#39;&gt;
+<a id="__codelineno-1-11" name="__codelineno-1-11"></a>4.0 &lt;type &#39;float&#39;&gt;
+<a id="__codelineno-1-12" name="__codelineno-1-12"></a>True &lt;type &#39;bool&#39;&gt;
+<a id="__codelineno-1-13" name="__codelineno-1-13"></a>4.32 &lt;type &#39;float&#39;&gt;
+<a id="__codelineno-1-14" name="__codelineno-1-14"></a>4.32 &lt;type &#39;str&#39;&gt;
+<a id="__codelineno-1-15" name="__codelineno-1-15"></a>4 &lt;type &#39;int&#39;&gt;
+<a id="__codelineno-1-16" name="__codelineno-1-16"></a>True &lt;type &#39;bool&#39;&gt;
+<a id="__codelineno-1-17" name="__codelineno-1-17"></a>invalid literal for int() with base 10: &#39;abc&#39;
+<a id="__codelineno-1-18" name="__codelineno-1-18"></a>True &lt;type &#39;bool&#39;&gt;
+<a id="__codelineno-1-19" name="__codelineno-1-19"></a>False &lt;type &#39;bool&#39;&gt;
+<a id="__codelineno-1-20" name="__codelineno-1-20"></a>False &lt;type &#39;bool&#39;&gt;
+<a id="__codelineno-1-21" name="__codelineno-1-21"></a>None &lt;type &#39;NoneType&#39;&gt;
+<a id="__codelineno-1-22" name="__codelineno-1-22"></a>False &lt;type &#39;bool&#39;&gt;
+<a id="__codelineno-1-23" name="__codelineno-1-23"></a>False &lt;type &#39;bool&#39;&gt;
+</code></pre></div></td></tr></table></div>
+<p><span id="refheading382462423505" name="refheading382462423505" class="odt-bookmark-anchor"></span></p>
+<h2 id="33-zakres-zmiennych">3.3. <span style="color: #4f81bd">Zakres zmiennych</span></h2>
+<hr style="border:0; border-top:0.99pt solid #000000; margin:0.75em 0;" data-odt-border="top" />
+<div style="margin:0 0 0.75em 0; background-color:#e6e6e6; padding:0.35em 0.6em">Program (bases_02)</div>
+
+<hr style="border:0; border-top:0.99pt solid #000000; margin:0.75em 0;" data-odt-border="bottom" />
+
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
+<span class="odt-code-line"><span class="odt-code-line-content"># -*- coding=utf-8 -*-</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># zakres zmiennych</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span> f1<span style="color:#008080">():</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    # używa się zmiennej globalnej i</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">global</span> i</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    i<span style="color:#008080">+=</span>1</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    j<span style="color:#008080">=</span>10</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">print</span> <span style="color:#a31515">&quot;f1[i,j]=[%s,%s]&quot;</span> <span style="color:#008080">%</span> <span style="color:#008080">(</span>i<span style="color:#008080">,</span>j<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span> f2<span style="color:#008080">():</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    # używa się zmiennej globalnej i</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">global</span> i</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    i<span style="color:#008080">+=</span>1</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    j<span style="color:#008080">=</span>20</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">print</span> <span style="color:#a31515">&quot;f2[i,j]=[%s,%s]&quot;</span> <span style="color:#008080">%</span> <span style="color:#008080">(</span>i<span style="color:#008080">,</span>j<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span> f3<span style="color:#008080">():</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    # użyto zmiennej lokalnej i</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    i<span style="color:#008080">=</span>1</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    j<span style="color:#008080">=</span>30</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">print</span> <span style="color:#a31515">&quot;f3[i,j]=[%s,%s]&quot;</span> <span style="color:#008080">%</span> <span style="color:#008080">(</span>i<span style="color:#008080">,</span>j<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># testy</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">i<span style="color:#008080">=</span>0</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">j=0 # te dwie zmienne nie są znane funkcji f</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    # tylko wtedy, gdy funkcja ta jawnie zadeklaruje je za pomocą instrukcji global</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    # że zamierza z nich korzystać</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">f1<span style="color:#008080">()</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">f2<span style="color:#008080">()</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">f3<span style="color:#008080">()</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">print</span> <span style="color:#a31515">&quot;test[i,j]=[%s,%s]&quot;</span> <span style="color:#008080">%</span> <span style="color:#008080">(</span>i<span style="color:#008080">,</span>j<span style="color:#008080">)</span></span></span>
+</code></pre></div>
+
+<p>Wyniki</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-2-1">1</a></span>
+<span class="normal"><a href="#__codelineno-2-2">2</a></span>
+<span class="normal"><a href="#__codelineno-2-3">3</a></span>
+<span class="normal"><a href="#__codelineno-2-4">4</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1"></a>f1[i,j]=[1,10]
+<a id="__codelineno-2-2" name="__codelineno-2-2"></a>f2[i,j]=[2,20]
+<a id="__codelineno-2-3" name="__codelineno-2-3"></a>f3[i,j]=[1,30]
+<a id="__codelineno-2-4" name="__codelineno-2-4"></a>test[i,j]=[2,0]
+</code></pre></div></td></tr></table></div>
+<p>Uwagi:</p>
+<ul>
+<li>skrypt pokazuje wykorzystanie zmiennej i, zadeklarowanej jako globalna w funkcjach f1 i f2. W tym przypadku program główny oraz funkcje f1 i f2 współdzielą tę samą zmienną i.</li>
+</ul>
+<p><span id="refheading382482423505" name="refheading382482423505" class="odt-bookmark-anchor"></span></p>
+<h2 id="34-listy-krotki-i-sowniki">3.4. <span style="color: #4f81bd">Listy, krotki i słowniki</span></h2>
+<p><span id="refheading382502423505" name="refheading382502423505" class="odt-bookmark-anchor"></span></p>
+<h3 id="341-listy-jednowymiarowe">3.4.1. <span style="color: #4f81bd">Listy jednowymiarowe</span></h3>
+<hr style="border:0; border-top:0.99pt solid #000000; margin:0.75em 0;" data-odt-border="top" />
+<div style="margin:0 0 0.75em 0; background-color:#e6e6e6; padding:0.35em 0.6em">Program (bases_03)</div>
+
+<hr style="border:0; border-top:0.99pt solid #000000; margin:0.75em 0;" data-odt-border="bottom" />
+
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-markdown">
+<span class="odt-code-line"><span class="odt-code-line-content"># -*- coding=utf-8 -*-</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># listy jednowymiarowe</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># inicjalizacja</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">list1<span style="color:#008080">=[</span>0<span style="color:#008080">,</span>1<span style="color:#008080">,</span>2<span style="color:#008080">,</span>3<span style="color:#008080">,</span>4<span style="color:#008080">,</span>5<span style="color:#008080">]</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># przeglądanie – 1</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">print</span> <span style="color:#a31515">&quot;list1 a %s elements&quot;</span> <span style="color:#008080">%</span> <span style="color:#008080">(</span>len<span style="color:#008080">(</span>list1<span style="color:#008080">))</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">for</span> i <span style="color:#0000ff">in</span> range<span style="color:#008080">(</span>len<span style="color:#008080">(</span>list1<span style="color:#008080">)):</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">print</span> <span style="color:#a31515">&quot;list1[%s]=%s&quot;</span> <span style="color:#008080">%</span> <span style="color:#008080">(</span>i<span style="color:#008080">,</span> list1<span style="color:#008080">[</span>i<span style="color:#008080">])</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">list1<span style="color:#008080">[</span>1<span style="color:#008080">]=</span>10<span style="color:#008080">;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># przeglądanie – 2</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">print</span> <span style="color:#a31515">&quot;list1 a %s elements&quot;</span> <span style="color:#008080">%</span> <span style="color:#008080">(</span>len<span style="color:#008080">(</span>list1<span style="color:#008080">))</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">for</span> element <span style="color:#0000ff">in</span> list1<span style="color:#008080">:</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">print</span> element</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># dodanie dwóch elementów</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">list1<span style="color:#008080">[</span>len<span style="color:#008080">(</span>list1<span style="color:#008080">):]=[</span>10<span style="color:#008080">,</span>11<span style="color:#008080">]</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">print</span> <span style="color:#008080">(</span><span style="color:#a31515">&quot;%s&quot;</span><span style="color:#008080">)</span> <span style="color:#008080">%</span> <span style="color:#008080">(</span>list1<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># usunięcie dwóch ostatnich elementów</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">list1<span style="color:#008080">[</span>len<span style="color:#008080">(</span>list1<span style="color:#008080">)-</span>2<span style="color:#008080">:]=[]</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">print</span> <span style="color:#008080">(</span><span style="color:#a31515">&quot;%s&quot;</span><span style="color:#008080">)</span> <span style="color:#008080">%</span> <span style="color:#008080">(</span>list1<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># dodanie krotki na początku listy</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">list1<span style="color:#008080">[:</span>0<span style="color:#008080">]=[-</span>10<span style="color:#008080">,</span> <span style="color:#008080">-</span>11<span style="color:#008080">,</span> <span style="color:#008080">-</span>12<span style="color:#008080">]</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">print</span> <span style="color:#008080">(</span><span style="color:#a31515">&quot;%s&quot;</span><span style="color:#008080">)</span> <span style="color:#008080">%</span> <span style="color:#008080">(</span>list1<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># wstawienie dwóch elementów w środku listy</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">list1<span style="color:#008080">[</span>3<span style="color:#008080">:</span>3<span style="color:#008080">]=[</span>100<span style="color:#008080">,</span>101<span style="color:#008080">]</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">print</span> <span style="color:#008080">(</span><span style="color:#a31515">&quot;%s&quot;</span><span style="color:#008080">)</span> <span style="color:#008080">%</span> <span style="color:#008080">(</span>list1<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># usunięcie dwóch elementów ze środka listy</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">list1<span style="color:#008080">[</span>3<span style="color:#008080">:</span>4<span style="color:#008080">]=[]</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">print</span> <span style="color:#008080">(</span><span style="color:#a31515">&quot;%s&quot;</span><span style="color:#008080">)</span> <span style="color:#008080">%</span> <span style="color:#008080">(</span>list1<span style="color:#008080">)</span></span></span>
+</code></pre></div>
+
+<p>Uwagi:</p>
+<ul>
+<li>notacja tablica[i:j] oznacza elementy <strong>od i</strong> do <strong>j-1</strong> tablicy;</li>
+<li>notacja [i:] oznacza elementy <strong>od i</strong> oraz <strong>kolejne</strong> w tablicy;</li>
+<li>zapis [:i] oznacza elementy tablicy <strong>od 0</strong> do <strong>i-1</strong>;</li>
+<li>wiersz 20: <em>print (%s) % (list1)</em> wyświetla ciąg znaków: „<em>[ list1[0], list1[2], ..., list1[n-1]]</em>”.</li>
+</ul>
+<p>Wyniki</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-3-1"> 1</a></span>
+<span class="normal"><a href="#__codelineno-3-2"> 2</a></span>
+<span class="normal"><a href="#__codelineno-3-3"> 3</a></span>
+<span class="normal"><a href="#__codelineno-3-4"> 4</a></span>
+<span class="normal"><a href="#__codelineno-3-5"> 5</a></span>
+<span class="normal"><a href="#__codelineno-3-6"> 6</a></span>
+<span class="normal"><a href="#__codelineno-3-7"> 7</a></span>
+<span class="normal"><a href="#__codelineno-3-8"> 8</a></span>
+<span class="normal"><a href="#__codelineno-3-9"> 9</a></span>
+<span class="normal"><a href="#__codelineno-3-10">10</a></span>
+<span class="normal"><a href="#__codelineno-3-11">11</a></span>
+<span class="normal"><a href="#__codelineno-3-12">12</a></span>
+<span class="normal"><a href="#__codelineno-3-13">13</a></span>
+<span class="normal"><a href="#__codelineno-3-14">14</a></span>
+<span class="normal"><a href="#__codelineno-3-15">15</a></span>
+<span class="normal"><a href="#__codelineno-3-16">16</a></span>
+<span class="normal"><a href="#__codelineno-3-17">17</a></span>
+<span class="normal"><a href="#__codelineno-3-18">18</a></span>
+<span class="normal"><a href="#__codelineno-3-19">19</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1"></a>list1 a 6 elements
+<a id="__codelineno-3-2" name="__codelineno-3-2"></a>list1[0]=0
+<a id="__codelineno-3-3" name="__codelineno-3-3"></a>list1[1]=1
+<a id="__codelineno-3-4" name="__codelineno-3-4"></a>list1[2]=2
+<a id="__codelineno-3-5" name="__codelineno-3-5"></a>list1[3]=3
+<a id="__codelineno-3-6" name="__codelineno-3-6"></a>list1[4]=4
+<a id="__codelineno-3-7" name="__codelineno-3-7"></a>list1[5]=5
+<a id="__codelineno-3-8" name="__codelineno-3-8"></a>list1 a 6 elements
+<a id="__codelineno-3-9" name="__codelineno-3-9"></a>0
+<a id="__codelineno-3-10" name="__codelineno-3-10"></a>10
+<a id="__codelineno-3-11" name="__codelineno-3-11"></a>2
+<a id="__codelineno-3-12" name="__codelineno-3-12"></a>3
+<a id="__codelineno-3-13" name="__codelineno-3-13"></a>4
+<a id="__codelineno-3-14" name="__codelineno-3-14"></a>5
+<a id="__codelineno-3-15" name="__codelineno-3-15"></a>[0, 10, 2, 3, 4, 5, 10, 11]
+<a id="__codelineno-3-16" name="__codelineno-3-16"></a>[0, 10, 2, 3, 4, 5]
+<a id="__codelineno-3-17" name="__codelineno-3-17"></a>[-10, -11, -12, 0, 10, 2, 3, 4, 5]
+<a id="__codelineno-3-18" name="__codelineno-3-18"></a>[-10, -11, -12, 100, 101, 0, 10, 2, 3, 4, 5]
+<a id="__codelineno-3-19" name="__codelineno-3-19"></a>[-10, -11, -12, 101, 0, 10, 2, 3, 4, 5]
+</code></pre></div></td></tr></table></div>
+<p>Powyższy kod można zapisać inaczej (bases_03b), korzystając z niektórych metod list:</p>
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-markdown">
+<span class="odt-code-line"><span class="odt-code-line-content"># -*- coding=utf-8 -*-</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># listy jednowymiarowe</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># inicjalizacja</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">list1<span style="color:#008080">=[</span>0<span style="color:#008080">,</span>1<span style="color:#008080">,</span>2<span style="color:#008080">,</span>3<span style="color:#008080">,</span>4<span style="color:#008080">,</span>5<span style="color:#008080">]</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># przeglądanie – 1</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">print</span> <span style="color:#a31515">&quot;list1 a %s elements&quot;</span> <span style="color:#008080">%</span> <span style="color:#008080">(</span>len<span style="color:#008080">(</span>list1<span style="color:#008080">))</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">for</span> i <span style="color:#0000ff">in</span> range<span style="color:#008080">(</span>len<span style="color:#008080">(</span>list1<span style="color:#008080">)):</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">print</span> <span style="color:#a31515">&quot;list1[%s]=%s&quot;</span> <span style="color:#008080">%</span> <span style="color:#008080">(</span>i<span style="color:#008080">,</span> list1<span style="color:#008080">[</span>i<span style="color:#008080">])</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">list1<span style="color:#008080">[</span>1<span style="color:#008080">]=</span>10</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># przeglądanie – 2</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">print</span> <span style="color:#a31515">&quot;list1 a %s elements&quot;</span> <span style="color:#008080">%</span> <span style="color:#008080">(</span>len<span style="color:#008080">(</span>list1<span style="color:#008080">))</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">for</span> element <span style="color:#0000ff">in</span> list1<span style="color:#008080">:</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">print</span> element</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># dodanie dwóch elementów</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">list1<span style="color:#0000ff">.</span>extend<span style="color:#008080">([</span>10<span style="color:#008080">,</span>11<span style="color:#008080">])</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">print</span> <span style="color:#008080">(</span><span style="color:#a31515">&quot;%s&quot;</span><span style="color:#008080">)</span> <span style="color:#008080">%</span> <span style="color:#008080">(</span>list1<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># usunięcie dwóch ostatnich elementów</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">del</span> list1<span style="color:#008080">[</span>len<span style="color:#008080">(</span>list1<span style="color:#008080">)-</span>2<span style="color:#008080">:]</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">print</span> <span style="color:#008080">(</span><span style="color:#a31515">&quot;%s&quot;</span><span style="color:#008080">)</span> <span style="color:#008080">%</span> <span style="color:#008080">(</span>list1<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># dodanie krotki na początku listy</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">for</span> i <span style="color:#0000ff">in</span> <span style="color:#008080">(-</span>12<span style="color:#008080">,</span> <span style="color:#008080">-</span>11<span style="color:#008080">,</span> <span style="color:#008080">-</span>10<span style="color:#008080">):</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    list1<span style="color:#0000ff">.</span>insert<span style="color:#008080">(</span>0<span style="color:#008080">,</span>i<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">print</span> <span style="color:#008080">(</span><span style="color:#a31515">&quot;%s&quot;</span><span style="color:#008080">)</span> <span style="color:#008080">%</span> <span style="color:#008080">(</span>list1<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># wstawienie w środku listy</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">for</span> i <span style="color:#0000ff">in</span> <span style="color:#008080">(</span>101<span style="color:#008080">,</span>100<span style="color:#008080">):</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    list1<span style="color:#0000ff">.</span>insert<span style="color:#008080">(</span>3<span style="color:#008080">,</span>i<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">print</span> <span style="color:#008080">(</span><span style="color:#a31515">&quot;%s&quot;</span><span style="color:#008080">)</span> <span style="color:#008080">%</span> <span style="color:#008080">(</span>list1<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># usunięcie w środku listy</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">del</span> list1<span style="color:#008080">[</span>3<span style="color:#008080">:</span>4<span style="color:#008080">]</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">print</span> <span style="color:#008080">(</span><span style="color:#a31515">&quot;%s&quot;</span><span style="color:#008080">)</span> <span style="color:#008080">%</span> <span style="color:#008080">(</span>list1<span style="color:#008080">)</span></span></span>
+</code></pre></div>
+
+<p>Uzyskane wyniki są takie same jak w poprzedniej wersji.</p>
+<p><span id="refheading382522423505" name="refheading382522423505" class="odt-bookmark-anchor"></span></p>
+<h3 id="342-sownik">3.4.2. <span style="color: #4f81bd">Słownik</span></h3>
+<hr style="border:0; border-top:0.99pt solid #000000; margin:0.75em 0;" data-odt-border="top" />
+<div style="margin:0 0 0.75em 0; background-color:#e6e6e6; padding:0.35em 0.6em">Program (bases_04)</div>
+
+<hr style="border:0; border-top:0.99pt solid #000000; margin:0.75em 0;" data-odt-border="bottom" />
+
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
+<span class="odt-code-line"><span class="odt-code-line-content"># -*- coding=utf-8 -*-</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span> existe<span style="color:#008080">(</span>conjoints<span style="color:#008080">,</span>mari<span style="color:#008080">):</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    # sprawdza, czy klucz „mari” występuje w słowniku „conjoints”</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">if</span><span style="color:#008080">(</span>conjoints<span style="color:#0000ff">.</span>has_key<span style="color:#008080">(</span>mari<span style="color:#008080">)):</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">print</span> <span style="color:#a31515">&quot;La cle [%s] existe associee a la valeur [%s]&quot;</span> <span style="color:#008080">%</span> <span style="color:#008080">(</span>mari<span style="color:#008080">,</span> conjoints<span style="color:#008080">[</span>mari<span style="color:#008080">])</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">else</span><span style="color:#008080">:</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">print</span> <span style="color:#a31515">&quot;La cle [%s] n&#x27;existe pas&quot;</span> <span style="color:#008080">%</span> <span style="color:#008080">(</span>mari<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># ----------------------------- Główna</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># słowniki</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">conjoints<span style="color:#008080">={</span><span style="color:#a31515">&quot;Pierre&quot;</span><span style="color:#008080">:</span><span style="color:#a31515">&quot;Gisele&quot;</span><span style="color:#008080">,</span> <span style="color:#a31515">&quot;Paul&quot;</span><span style="color:#008080">:</span><span style="color:#a31515">&quot;Virginie&quot;</span><span style="color:#008080">,</span> <span style="color:#a31515">&quot;Jacques&quot;</span><span style="color:#008080">:</span><span style="color:#a31515">&quot;Lucette&quot;</span><span style="color:#008080">,</span><span style="color:#a31515">&quot;Jean&quot;</span><span style="color:#008080">:</span><span style="color:#a31515">&quot;&quot;</span><span style="color:#008080">}</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># przeglądanie – 1</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">print</span> <span style="color:#a31515">&quot;Nombre d&#x27;elements du dictionnaire : %s &quot;</span> <span style="color:#008080">%</span> <span style="color:#008080">(</span>len<span style="color:#008080">(</span>conjoints<span style="color:#008080">))</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">for</span> <span style="color:#008080">(</span>cle<span style="color:#008080">,</span>valeur<span style="color:#008080">)</span> <span style="color:#0000ff">in</span> conjoints<span style="color:#0000ff">.</span>items<span style="color:#008080">():</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">print</span> <span style="color:#a31515">&quot;conjoints[%s]=%s&quot;</span> <span style="color:#008080">%</span> <span style="color:#008080">(</span>cle<span style="color:#008080">,</span>valeur<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># lista kluczy słownika</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">print</span> <span style="color:#a31515">&quot;liste des cles-------------&quot;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">cles<span style="color:#008080">=</span>conjoints<span style="color:#0000ff">.</span>keys<span style="color:#008080">()</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">print</span> <span style="color:#008080">(</span><span style="color:#a31515">&quot;%s&quot;</span><span style="color:#008080">)</span> <span style="color:#008080">%</span> <span style="color:#008080">(</span>cles<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># lista wartości słownika</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">print</span> <span style="color:#a31515">&quot;liste des valeurs------------&quot;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">valeurs<span style="color:#008080">=</span>conjoints<span style="color:#0000ff">.</span>values<span style="color:#008080">()</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">print</span> <span style="color:#008080">(</span><span style="color:#a31515">&quot;%s&quot;</span><span style="color:#008080">)</span> <span style="color:#008080">%</span> <span style="color:#008080">(</span>valeurs<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># wyszukiwanie klucza</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">existe<span style="color:#008080">(</span>conjoints<span style="color:#008080">,</span><span style="color:#a31515">&quot;Jacques&quot;</span><span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">existe<span style="color:#008080">(</span>conjoints<span style="color:#008080">,</span><span style="color:#a31515">&quot;Lucette&quot;</span><span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">existe<span style="color:#008080">(</span>conjoints<span style="color:#008080">,</span><span style="color:#a31515">&quot;Jean&quot;</span><span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># usunięcie pary klucz-wartość</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">del</span> <span style="color:#008080">(</span>conjoints<span style="color:#008080">[</span><span style="color:#a31515">&quot;Jean&quot;</span><span style="color:#008080">])</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">print</span> <span style="color:#a31515">&quot;Nombre d&#x27;elements du dictionnaire : %s &quot;</span> <span style="color:#008080">%</span> <span style="color:#008080">(</span>len<span style="color:#008080">(</span>conjoints<span style="color:#008080">))</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">print</span> <span style="color:#008080">(</span><span style="color:#a31515">&quot;%s&quot;</span><span style="color:#008080">)</span> <span style="color:#008080">%</span> <span style="color:#008080">(</span>conjoints<span style="color:#008080">)</span></span></span>
+</code></pre></div>
+
+<p>Uwagi:</p>
+<ul>
+<li>wiersz 17: <em>conjoints.items()</em> zwraca listę par (klucz, wartość) ze słownika <em>połączonego;</em></li>
+<li>wiersz 22: <em>conjoints.keys()</em> zwraca klucze słownika <em>conjoints;</em></li>
+<li>wiersz 27: <em>conjoints.values()</em> zwraca wartości ze słownika <em>conjoints;</em></li>
+<li>wiersz 7: <em>conjoints.has_key(mąż)</em> zwraca <em>True,</em> jeśli klucz <em>mari</em> istnieje w słowniku <em>conjoints</em>, w przeciwnym razie zwraca <em>False</em>;</li>
+<li>wiersz 38: słownik można wyświetlić w jednym wierszu.</li>
+</ul>
+<hr style="border:0; border-top:0.99pt solid #000000; margin:0.75em 0;" data-odt-border="top" />
+<div style="margin:0 0 0.75em 0; background-color:#e6e6e6; padding:0.35em 0.6em">Wyniki</div>
+
+<hr style="border:0; border-top:0.99pt solid #000000; margin:0.75em 0;" data-odt-border="bottom" />
+
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-4-1"> 1</a></span>
+<span class="normal"><a href="#__codelineno-4-2"> 2</a></span>
+<span class="normal"><a href="#__codelineno-4-3"> 3</a></span>
+<span class="normal"><a href="#__codelineno-4-4"> 4</a></span>
+<span class="normal"><a href="#__codelineno-4-5"> 5</a></span>
+<span class="normal"><a href="#__codelineno-4-6"> 6</a></span>
+<span class="normal"><a href="#__codelineno-4-7"> 7</a></span>
+<span class="normal"><a href="#__codelineno-4-8"> 8</a></span>
+<span class="normal"><a href="#__codelineno-4-9"> 9</a></span>
+<span class="normal"><a href="#__codelineno-4-10">10</a></span>
+<span class="normal"><a href="#__codelineno-4-11">11</a></span>
+<span class="normal"><a href="#__codelineno-4-12">12</a></span>
+<span class="normal"><a href="#__codelineno-4-13">13</a></span>
+<span class="normal"><a href="#__codelineno-4-14">14</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1"></a>Nombre d&#39;elements du dictionnaire : 4
+<a id="__codelineno-4-2" name="__codelineno-4-2"></a>conjoints[Paul]=Virginie
+<a id="__codelineno-4-3" name="__codelineno-4-3"></a>conjoints[Jean]=
+<a id="__codelineno-4-4" name="__codelineno-4-4"></a>conjoints[Pierre]=Gisele
+<a id="__codelineno-4-5" name="__codelineno-4-5"></a>conjoints[Jacques]=Lucette
+<a id="__codelineno-4-6" name="__codelineno-4-6"></a>liste des cles-------------
+<a id="__codelineno-4-7" name="__codelineno-4-7"></a>[&#39;Paul&#39;, &#39;Jean&#39;, &#39;Pierre&#39;, &#39;Jacques&#39;]
+<a id="__codelineno-4-8" name="__codelineno-4-8"></a>liste des valeurs------------
+<a id="__codelineno-4-9" name="__codelineno-4-9"></a>[&#39;Virginie&#39;, &#39;&#39;, &#39;Gisele&#39;, &#39;Lucette&#39;]
+<a id="__codelineno-4-10" name="__codelineno-4-10"></a>La cle [Jacques] existe associee a la valeur [Lucette]
+<a id="__codelineno-4-11" name="__codelineno-4-11"></a>La cle [Lucette] n&#39;existe pas
+<a id="__codelineno-4-12" name="__codelineno-4-12"></a>La cle [Jean] existe associee a la valeur []
+<a id="__codelineno-4-13" name="__codelineno-4-13"></a>Nombre d&#39;elements du dictionnaire : 3
+<a id="__codelineno-4-14" name="__codelineno-4-14"></a>{&#39;Paul&#39;: &#39;Virginie&#39;, &#39;Pierre&#39;: &#39;Gisele&#39;, &#39;Jacques&#39;: &#39;Lucette&#39;}
+</code></pre></div></td></tr></table></div>
+<p><span id="refheading382542423505" name="refheading382542423505" class="odt-bookmark-anchor"></span></p>
+<h3 id="343-krotki">3.4.3. <span style="color: #4f81bd">Krotki</span></h3>
+<hr style="border:0; border-top:0.99pt solid #000000; margin:0.75em 0;" data-odt-border="top" />
+<div style="margin:0 0 0.75em 0; background-color:#e6e6e6; padding:0.35em 0.6em">Program (bases_05)</div>
+
+<hr style="border:0; border-top:0.99pt solid #000000; margin:0.75em 0;" data-odt-border="bottom" />
+
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-markdown">
+<span class="odt-code-line"><span class="odt-code-line-content"># -*- coding=utf-8 -*-</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># krotki</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># inicjalizacja</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">tab1<span style="color:#008080">=(</span>0<span style="color:#008080">,</span>1<span style="color:#008080">,</span>2<span style="color:#008080">,</span>3<span style="color:#008080">,</span>4<span style="color:#008080">,</span>5<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># przeglądanie – 1</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">print</span> <span style="color:#a31515">&quot;tab1 a %s elements&quot;</span> <span style="color:#008080">%</span> <span style="color:#008080">(</span>len<span style="color:#008080">(</span>tab1<span style="color:#008080">))</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">for</span> i <span style="color:#0000ff">in</span> range<span style="color:#008080">(</span>len<span style="color:#008080">(</span>tab1<span style="color:#008080">)):</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">print</span> <span style="color:#a31515">&quot;tab1[%s]=%s&quot;</span> <span style="color:#008080">%</span> <span style="color:#008080">(</span>i<span style="color:#008080">,</span> tab1<span style="color:#008080">[</span>i<span style="color:#008080">])</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># przeglądanie – 2</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">print</span> <span style="color:#a31515">&quot;tab1 a %s elements&quot;</span> <span style="color:#008080">%</span> <span style="color:#008080">(</span>len<span style="color:#008080">(</span>tab1<span style="color:#008080">))</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">for</span> element <span style="color:#0000ff">in</span> tab1<span style="color:#008080">:</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">print</span> element</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># modyfikacja elementu</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">tab1<span style="color:#008080">[</span>0<span style="color:#008080">]=-</span>1</span></span>
+</code></pre></div>
+
+<p><em><span style="color: #008080">    </span></em></p>
+<hr style="border:0; border-top:0.99pt solid #000000; margin:0.75em 0;" data-odt-border="top" />
+<div style="margin:0 0 0.75em 0; background-color:#e6e6e6; padding:0.35em 0.6em">Wyniki</div>
+
+<hr style="border:0; border-top:0.99pt solid #000000; margin:0.75em 0;" data-odt-border="bottom" />
+
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-5-1"> 1</a></span>
+<span class="normal"><a href="#__codelineno-5-2"> 2</a></span>
+<span class="normal"><a href="#__codelineno-5-3"> 3</a></span>
+<span class="normal"><a href="#__codelineno-5-4"> 4</a></span>
+<span class="normal"><a href="#__codelineno-5-5"> 5</a></span>
+<span class="normal"><a href="#__codelineno-5-6"> 6</a></span>
+<span class="normal"><a href="#__codelineno-5-7"> 7</a></span>
+<span class="normal"><a href="#__codelineno-5-8"> 8</a></span>
+<span class="normal"><a href="#__codelineno-5-9"> 9</a></span>
+<span class="normal"><a href="#__codelineno-5-10">10</a></span>
+<span class="normal"><a href="#__codelineno-5-11">11</a></span>
+<span class="normal"><a href="#__codelineno-5-12">12</a></span>
+<span class="normal"><a href="#__codelineno-5-13">13</a></span>
+<span class="normal"><a href="#__codelineno-5-14">14</a></span>
+<span class="normal"><a href="#__codelineno-5-15">15</a></span>
+<span class="normal"><a href="#__codelineno-5-16">16</a></span>
+<span class="normal"><a href="#__codelineno-5-17">17</a></span>
+<span class="normal"><a href="#__codelineno-5-18">18</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1"></a>tab1 a 6 elements
+<a id="__codelineno-5-2" name="__codelineno-5-2"></a>tab1[0]=0
+<a id="__codelineno-5-3" name="__codelineno-5-3"></a>tab1[1]=1
+<a id="__codelineno-5-4" name="__codelineno-5-4"></a>tab1[2]=2
+<a id="__codelineno-5-5" name="__codelineno-5-5"></a>tab1[3]=3
+<a id="__codelineno-5-6" name="__codelineno-5-6"></a>tab1[4]=4
+<a id="__codelineno-5-7" name="__codelineno-5-7"></a>tab1[5]=5
+<a id="__codelineno-5-8" name="__codelineno-5-8"></a>tab1 a 6 elements
+<a id="__codelineno-5-9" name="__codelineno-5-9"></a>0
+<a id="__codelineno-5-10" name="__codelineno-5-10"></a>1
+<a id="__codelineno-5-11" name="__codelineno-5-11"></a>2
+<a id="__codelineno-5-12" name="__codelineno-5-12"></a>3
+<a id="__codelineno-5-13" name="__codelineno-5-13"></a>4
+<a id="__codelineno-5-14" name="__codelineno-5-14"></a>5
+<a id="__codelineno-5-15" name="__codelineno-5-15"></a>Traceback (most recent call last):
+<a id="__codelineno-5-16" name="__codelineno-5-16"></a>  File &quot;exemple_05.py&quot;, line 18, in &lt;module&gt;
+<a id="__codelineno-5-17" name="__codelineno-5-17"></a>    tab1[0]=-1
+<a id="__codelineno-5-18" name="__codelineno-5-18"></a>TypeError: &#39;tuple&#39; object does not support item assignment
+</code></pre></div></td></tr></table></div>
+<p>Uwagi:</p>
+<ul>
+<li>wiersze 15–18 wyników: pokazują, że krotki nie można modyfikować.</li>
+</ul>
+<p><span id="refheading382562423505" name="refheading382562423505" class="odt-bookmark-anchor"></span></p>
+<h3 id="344-listy-wielowymiarowe">3.4.4. <span style="color: #4f81bd">Listy wielowymiarowe</span></h3>
+<hr style="border:0; border-top:0.99pt solid #000000; margin:0.75em 0;" data-odt-border="top" />
+<div style="margin:0 0 0.75em 0; background-color:#e6e6e6; padding:0.35em 0.6em">Program (bases_06)</div>
+
+<hr style="border:0; border-top:0.99pt solid #000000; margin:0.75em 0;" data-odt-border="bottom" />
+
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-markdown">
+<span class="odt-code-line"><span class="odt-code-line-content"># -*- coding=utf-8 -*-</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># listy wielowymiarowe</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># inicjalizacja</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">multi<span style="color:#008080">=[[</span>0<span style="color:#008080">,</span>1<span style="color:#008080">,</span>2<span style="color:#008080">],</span> <span style="color:#008080">[</span>10<span style="color:#008080">,</span>11<span style="color:#008080">,</span>12<span style="color:#008080">,</span>13<span style="color:#008080">],</span> <span style="color:#008080">[</span>20<span style="color:#008080">,</span>21<span style="color:#008080">,</span>22<span style="color:#008080">,</span>23<span style="color:#008080">,</span>24<span style="color:#008080">]]</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># przeglądanie</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">for</span> i1 <span style="color:#0000ff">in</span> range<span style="color:#008080">(</span>len<span style="color:#008080">(</span>multi<span style="color:#008080">)):</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">for</span> i2 <span style="color:#0000ff">in</span> range<span style="color:#008080">(</span>len<span style="color:#008080">(</span>multi<span style="color:#008080">[</span>i1<span style="color:#008080">])):</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">print</span> <span style="color:#a31515">&quot;multi[%s][%s]=%s&quot;</span> <span style="color:#008080">%</span> <span style="color:#008080">(</span>i1<span style="color:#008080">,</span>i2<span style="color:#008080">,</span>multi<span style="color:#008080">[</span>i1<span style="color:#008080">][</span>i2<span style="color:#008080">])</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># słowniki wielowymiarowe</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># inicjalizacja</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">multi<span style="color:#008080">={</span><span style="color:#a31515">&quot;zero&quot;</span><span style="color:#008080">:[</span>0<span style="color:#008080">,</span>1<span style="color:#008080">],</span> <span style="color:#a31515">&quot;un&quot;</span><span style="color:#008080">:[</span>10<span style="color:#008080">,</span>11<span style="color:#008080">,</span>12<span style="color:#008080">,</span>13<span style="color:#008080">],</span> <span style="color:#a31515">&quot;deux&quot;</span><span style="color:#008080">:[</span>20<span style="color:#008080">,</span>21<span style="color:#008080">,</span>22<span style="color:#008080">,</span>23<span style="color:#008080">,</span>24<span style="color:#008080">]}</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># przeglądanie</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">for</span> <span style="color:#008080">(</span>cle<span style="color:#008080">,</span>valeur<span style="color:#008080">)</span> <span style="color:#0000ff">in</span> multi<span style="color:#0000ff">.</span>items<span style="color:#008080">():</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">for</span> i2 <span style="color:#0000ff">in</span> range<span style="color:#008080">(</span>len<span style="color:#008080">(</span>multi<span style="color:#008080">[</span>cle<span style="color:#008080">])):</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">print</span> <span style="color:#a31515">&quot;multi[%s][%s]=%s&quot;</span> <span style="color:#008080">%</span> <span style="color:#008080">(</span>cle<span style="color:#008080">,</span>i2<span style="color:#008080">,</span>multi<span style="color:#008080">[</span>cle<span style="color:#008080">][</span>i2<span style="color:#008080">])</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+</code></pre></div>
+
+<hr style="border:0; border-top:0.99pt solid #000000; margin:0.75em 0;" data-odt-border="top" />
+<div style="margin:0 0 0.75em 0; background-color:#e6e6e6; padding:0.35em 0.6em">Wyniki</div>
+
+<hr style="border:0; border-top:0.99pt solid #000000; margin:0.75em 0;" data-odt-border="bottom" />
+
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-6-1"> 1</a></span>
+<span class="normal"><a href="#__codelineno-6-2"> 2</a></span>
+<span class="normal"><a href="#__codelineno-6-3"> 3</a></span>
+<span class="normal"><a href="#__codelineno-6-4"> 4</a></span>
+<span class="normal"><a href="#__codelineno-6-5"> 5</a></span>
+<span class="normal"><a href="#__codelineno-6-6"> 6</a></span>
+<span class="normal"><a href="#__codelineno-6-7"> 7</a></span>
+<span class="normal"><a href="#__codelineno-6-8"> 8</a></span>
+<span class="normal"><a href="#__codelineno-6-9"> 9</a></span>
+<span class="normal"><a href="#__codelineno-6-10">10</a></span>
+<span class="normal"><a href="#__codelineno-6-11">11</a></span>
+<span class="normal"><a href="#__codelineno-6-12">12</a></span>
+<span class="normal"><a href="#__codelineno-6-13">13</a></span>
+<span class="normal"><a href="#__codelineno-6-14">14</a></span>
+<span class="normal"><a href="#__codelineno-6-15">15</a></span>
+<span class="normal"><a href="#__codelineno-6-16">16</a></span>
+<span class="normal"><a href="#__codelineno-6-17">17</a></span>
+<span class="normal"><a href="#__codelineno-6-18">18</a></span>
+<span class="normal"><a href="#__codelineno-6-19">19</a></span>
+<span class="normal"><a href="#__codelineno-6-20">20</a></span>
+<span class="normal"><a href="#__codelineno-6-21">21</a></span>
+<span class="normal"><a href="#__codelineno-6-22">22</a></span>
+<span class="normal"><a href="#__codelineno-6-23">23</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-6-1" name="__codelineno-6-1"></a>multi[0][0]=0
+<a id="__codelineno-6-2" name="__codelineno-6-2"></a>multi[0][1]=1
+<a id="__codelineno-6-3" name="__codelineno-6-3"></a>multi[0][2]=2
+<a id="__codelineno-6-4" name="__codelineno-6-4"></a>multi[1][0]=10
+<a id="__codelineno-6-5" name="__codelineno-6-5"></a>multi[1][1]=11
+<a id="__codelineno-6-6" name="__codelineno-6-6"></a>multi[1][2]=12
+<a id="__codelineno-6-7" name="__codelineno-6-7"></a>multi[1][3]=13
+<a id="__codelineno-6-8" name="__codelineno-6-8"></a>multi[2][0]=20
+<a id="__codelineno-6-9" name="__codelineno-6-9"></a>multi[2][1]=21
+<a id="__codelineno-6-10" name="__codelineno-6-10"></a>multi[2][2]=22
+<a id="__codelineno-6-11" name="__codelineno-6-11"></a>multi[2][3]=23
+<a id="__codelineno-6-12" name="__codelineno-6-12"></a>multi[2][4]=24
+<a id="__codelineno-6-13" name="__codelineno-6-13"></a>multi[zero][0]=0
+<a id="__codelineno-6-14" name="__codelineno-6-14"></a>multi[zero][1]=1
+<a id="__codelineno-6-15" name="__codelineno-6-15"></a>multi[un][0]=10
+<a id="__codelineno-6-16" name="__codelineno-6-16"></a>multi[un][1]=11
+<a id="__codelineno-6-17" name="__codelineno-6-17"></a>multi[un][2]=12
+<a id="__codelineno-6-18" name="__codelineno-6-18"></a>multi[un][3]=13
+<a id="__codelineno-6-19" name="__codelineno-6-19"></a>multi[deux][0]=20
+<a id="__codelineno-6-20" name="__codelineno-6-20"></a>multi[deux][1]=21
+<a id="__codelineno-6-21" name="__codelineno-6-21"></a>multi[deux][2]=22
+<a id="__codelineno-6-22" name="__codelineno-6-22"></a>multi[deux][3]=23
+<a id="__codelineno-6-23" name="__codelineno-6-23"></a>multi[deux][4]=24
+</code></pre></div></td></tr></table></div>
+<p><span id="refheading382582423505" name="refheading382582423505" class="odt-bookmark-anchor"></span></p>
+<h3 id="345-powiazania-miedzy-ancuchami-a-listami">3.4.5. <span style="color: #4f81bd">Powiązania między łańcuchami a listami</span></h3>
+<hr style="border:0; border-top:0.99pt solid #000000; margin:0.75em 0;" data-odt-border="top" />
+<div style="margin:0 0 0.75em 0; background-color:#e6e6e6; padding:0.35em 0.6em">Program (bases_07)</div>
+
+<hr style="border:0; border-top:0.99pt solid #000000; margin:0.75em 0;" data-odt-border="bottom" />
+
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-markdown">
+<span class="odt-code-line"><span class="odt-code-line-content"># -*- coding=Utf-8 -*-</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># przekształcanie ciągu znaków w listę</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">chaine<span style="color:#008080">=</span><span style="color:#a31515">&#x27;1:2:3:4&#x27;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">tab<span style="color:#008080">=</span>chaine<span style="color:#0000ff">.</span>split<span style="color:#008080">(</span><span style="color:#a31515">&#x27;:&#x27;</span><span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">print</span> type<span style="color:#008080">(</span>tab<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># wyświetlanie listy</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">print</span> <span style="color:#a31515">&quot;tab a %s elements&quot;</span> <span style="color:#008080">%</span> <span style="color:#008080">(</span>len<span style="color:#008080">(</span>tab<span style="color:#008080">))</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">print</span> <span style="color:#008080">(</span><span style="color:#a31515">&quot;%s&quot;</span><span style="color:#008080">)</span> <span style="color:#008080">%</span> <span style="color:#008080">(</span>tab<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># z listy do ciągu znaków</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">chaine2<span style="color:#008080">=</span><span style="color:#a31515">&quot;:&quot;</span><span style="color:#0000ff">.</span>join<span style="color:#008080">(</span>tab<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">print</span> <span style="color:#a31515">&quot;chaine2=%s&quot;</span> <span style="color:#008080">%</span> <span style="color:#008080">(</span>chaine2<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># dodajmy puste pole</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">chaine<span style="color:#008080">+=</span><span style="color:#a31515">&quot;:&quot;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">print</span> <span style="color:#a31515">&quot;chaine=%s&quot;</span> <span style="color:#008080">%</span> <span style="color:#008080">(</span>chaine<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">tab<span style="color:#008080">=</span>chaine<span style="color:#0000ff">.</span>split<span style="color:#008080">(</span><span style="color:#a31515">&quot;:&quot;</span><span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># wyświetlanie listy</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">print</span> <span style="color:#a31515">&quot;tab a %s elements&quot;</span> <span style="color:#008080">%</span> <span style="color:#008080">(</span>len<span style="color:#008080">(</span>tab<span style="color:#008080">))</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">print</span> <span style="color:#008080">(</span><span style="color:#a31515">&quot;%s&quot;</span><span style="color:#008080">)</span> <span style="color:#008080">%</span> <span style="color:#008080">(</span>tab<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># dodajmy ponownie puste pole</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">chaine<span style="color:#008080">+=</span><span style="color:#a31515">&quot;:&quot;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">print</span> <span style="color:#a31515">&quot;chaine=%s&quot;</span> <span style="color:#008080">%</span> <span style="color:#008080">(</span>chaine<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">tab<span style="color:#008080">=</span>chaine<span style="color:#0000ff">.</span>split<span style="color:#008080">(</span><span style="color:#a31515">&quot;:&quot;</span><span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># wyświetlanie listy</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">print</span> <span style="color:#a31515">&quot;tab a %s elements&quot;</span> <span style="color:#008080">%</span> <span style="color:#008080">(</span>len<span style="color:#008080">(</span>tab<span style="color:#008080">))</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">print</span> <span style="color:#008080">(</span><span style="color:#a31515">&quot;%s&quot;</span><span style="color:#008080">)</span> <span style="color:#008080">%</span> <span style="color:#008080">(</span>tab<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+</code></pre></div>
+
+<p>Uwagi:</p>
+<ul>
+<li>wiersz 5: metoda <em>chaine.split(separator)</em> dzieli ciąg znaków <em>chaine</em> na elementy oddzielone separatorem <em>séparateur</em> i zwraca je w postaci listy. W ten sposób wyrażenie <em>&#x27;1:2:3:4&#x27;.split(&quot;:&quot;)</em> ma za wartość listę <em>(&#x27;1&#x27;,&#x27;2&#x27;,&#x27;3&#x27;,&#x27;4&#x27;);</em></li>
+<li>wiersz 13: <em>&#x27;separateur&#x27;.join(liste)</em> ma wartość ciągu znaków <em>&#x27;lista[0]+separator+lista[1]+separator+...&#x27;.</em></li>
+</ul>
+<hr style="border:0; border-top:0.99pt solid #000000; margin:0.75em 0;" data-odt-border="top" />
+<div style="margin:0 0 0.75em 0; background-color:#e6e6e6; padding:0.35em 0.6em">Wyniki</div>
+
+<hr style="border:0; border-top:0.99pt solid #000000; margin:0.75em 0;" data-odt-border="bottom" />
+
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-7-1"> 1</a></span>
+<span class="normal"><a href="#__codelineno-7-2"> 2</a></span>
+<span class="normal"><a href="#__codelineno-7-3"> 3</a></span>
+<span class="normal"><a href="#__codelineno-7-4"> 4</a></span>
+<span class="normal"><a href="#__codelineno-7-5"> 5</a></span>
+<span class="normal"><a href="#__codelineno-7-6"> 6</a></span>
+<span class="normal"><a href="#__codelineno-7-7"> 7</a></span>
+<span class="normal"><a href="#__codelineno-7-8"> 8</a></span>
+<span class="normal"><a href="#__codelineno-7-9"> 9</a></span>
+<span class="normal"><a href="#__codelineno-7-10">10</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-7-1" name="__codelineno-7-1"></a>&lt;type &#39;list&#39;&gt;
+<a id="__codelineno-7-2" name="__codelineno-7-2"></a>tab a 4 elements
+<a id="__codelineno-7-3" name="__codelineno-7-3"></a>[&#39;1&#39;, &#39;2&#39;, &#39;3&#39;, &#39;4&#39;]
+<a id="__codelineno-7-4" name="__codelineno-7-4"></a>chaine2=1:2:3:4
+<a id="__codelineno-7-5" name="__codelineno-7-5"></a>chaine=1:2:3:4:
+<a id="__codelineno-7-6" name="__codelineno-7-6"></a>tab a 5 elements
+<a id="__codelineno-7-7" name="__codelineno-7-7"></a>[&#39;1&#39;, &#39;2&#39;, &#39;3&#39;, &#39;4&#39;, &#39;&#39;]
+<a id="__codelineno-7-8" name="__codelineno-7-8"></a>chaine=1:2:3:4::
+<a id="__codelineno-7-9" name="__codelineno-7-9"></a>tab a 6 elements
+<a id="__codelineno-7-10" name="__codelineno-7-10"></a>[&#39;1&#39;, &#39;2&#39;, &#39;3&#39;, &#39;4&#39;, &#39;&#39;, &#39;&#39;]
+</code></pre></div></td></tr></table></div>
+<p><span id="refheading382602423505" name="refheading382602423505" class="odt-bookmark-anchor"></span></p>
+<h2 id="35-wyrazenia-regularne">3.5. <span style="color: #4f81bd">Wyrażenia regularne</span></h2>
+<hr style="border:0; border-top:0.99pt solid #000000; margin:0.75em 0;" data-odt-border="top" />
+<div style="margin:0 0 0.75em 0; background-color:#e6e6e6; padding:0.35em 0.6em">Program (bases_09)</div>
+
+<hr style="border:0; border-top:0.99pt solid #000000; margin:0.75em 0;" data-odt-border="bottom" />
+
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
+<span class="odt-code-line"><span class="odt-code-line-content"># -*- coding=utf-8 -*-</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span> re</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># --------------------------------------------------------------------------</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span> compare<span style="color:#008080">(</span>modele<span style="color:#008080">,</span>chaine<span style="color:#008080">):</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    # porównaj ciąg znaków „chaîne” z wzorcem „modele”</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    # wyświetlanie wyników</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">print</span> <span style="color:#a31515">&quot;\nResultats(%s,%s)&quot;</span> <span style="color:#008080">%</span> <span style="color:#008080">(</span>chaine<span style="color:#008080">,</span>modele<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    match<span style="color:#008080">=</span>re<span style="color:#0000ff">.</span>match<span style="color:#008080">(</span>modele<span style="color:#008080">,</span>chaine<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">if</span> match<span style="color:#008080">:</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">print</span> match<span style="color:#0000ff">.</span>groups<span style="color:#008080">()</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">else</span><span style="color:#008080">:</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">print</span> <span style="color:#a31515">&quot;La chaine [%s] ne correspond pas au modele [%s]&quot;</span> <span style="color:#008080">%</span> <span style="color:#008080">(</span>chaine<span style="color:#008080">,</span>modele<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># wyrażenia regularne w języku Python</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># pobieranie poszczególnych pól z ciągu znaków</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># wzorzec: ciąg cyfr otoczony dowolnymi znakami</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># chcemy wyodrębnić tylko ciąg cyfr</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">modele<span style="color:#008080">=</span><span style="color:#a31515">r&quot;^.*?(\d+).*?$&quot;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># porównujemy ciąg znaków z wzorcem</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">compare<span style="color:#008080">(</span>modele<span style="color:#008080">,</span><span style="color:#a31515">&quot;xyz1234abcd&quot;</span><span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">compare<span style="color:#008080">(</span>modele<span style="color:#008080">,</span><span style="color:#a31515">&quot;12 34&quot;</span><span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">compare<span style="color:#008080">(</span>modele<span style="color:#008080">,</span><span style="color:#a31515">&quot;abcd&quot;</span><span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># wzór: ciąg cyfr otoczony dowolnymi znakami</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># chcemy uzyskać ciąg cyfr wraz z polami poprzedzającymi i następującymi po nim</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">modele<span style="color:#008080">=</span><span style="color:#a31515">r&quot;^(.*?)(\d+)(.*?)$&quot;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># porównujemy ciąg znaków z wzorcem</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">compare<span style="color:#008080">(</span>modele<span style="color:#008080">,</span><span style="color:#a31515">&quot;xyz1234abcd&quot;</span><span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">compare<span style="color:#008080">(</span>modele<span style="color:#008080">,</span><span style="color:#a31515">&quot;12 34&quot;</span><span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">compare<span style="color:#008080">(</span>modele<span style="color:#008080">,</span><span style="color:#a31515">&quot;abcd&quot;</span><span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># wzorzec – data w formacie dd/mm/rr</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">modele<span style="color:#008080">=</span><span style="color:#a31515">r&quot;^\s*(\d\d)\/(\d\d)\/(\d\d)\s*$&quot;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">compare<span style="color:#008080">(</span>modele<span style="color:#008080">,</span><span style="color:#a31515">&quot;10/05/97&quot;</span><span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">compare<span style="color:#008080">(</span>modele<span style="color:#008080">,</span><span style="color:#a31515">&quot; 04/04/01 &quot;</span><span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">compare<span style="color:#008080">(</span>modele<span style="color:#008080">,</span><span style="color:#a31515">&quot;5/1/01&quot;</span><span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># wzór – liczba dziesiętna</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">modele<span style="color:#008080">=</span><span style="color:#a31515">r&quot;^\s*([+|-]?)\s*(\d+\.\d*|\.\d+|\d+)\s*$&quot;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">compare<span style="color:#008080">(</span>modele<span style="color:#008080">,</span><span style="color:#a31515">&quot;187.8&quot;</span><span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">compare<span style="color:#008080">(</span>modele<span style="color:#008080">,</span><span style="color:#a31515">&quot;-0.6&quot;</span><span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">compare<span style="color:#008080">(</span>modele<span style="color:#008080">,</span><span style="color:#a31515">&quot;4&quot;</span><span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">compare<span style="color:#008080">(</span>modele<span style="color:#008080">,</span><span style="color:#a31515">&quot;.6&quot;</span><span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">compare<span style="color:#008080">(</span>modele<span style="color:#008080">,</span><span style="color:#a31515">&quot;4.&quot;</span><span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">compare<span style="color:#008080">(</span>modele<span style="color:#008080">,</span><span style="color:#a31515">&quot; + 4&quot;</span><span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># koniec</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+</code></pre></div>
+
+<p>Uwagi:</p>
+<ul>
+<li>zwróć uwagę na moduł zaimportowany w wierszu 3. To właśnie on zawiera funkcje do obsługi wyrażeń regularnych;</li>
+<li>wiersz 10: porównanie ciągu znaków z wyrażeniem regularnym (wzorem) zwraca wartość logiczną <em>True</em>, jeśli ciąg znaków pasuje do wzoru, a w przeciwnym razie – <em>False</em>;</li>
+<li>wiersz 12: <em>match.groups()</em> to krotka, której elementami są fragmenty ciągu odpowiadające elementom wyrażenia regularnego ujętym w nawiasy. W wzorcu:</li>
+<li><em>^.*?(\d+).*?</em>, <em>match.groups</em>() będzie krotką zawierającą jeden element;</li>
+<li><em>^(.*?)(\d+)(.*?)$</em>,  <em>match.groups</em>() będzie krotką składającą się z 3 elementów.</li>
+</ul>
+<hr style="border:0; border-top:0.99pt solid #000000; margin:0.75em 0;" data-odt-border="top" />
+<div style="margin:0 0 0.75em 0; background-color:#e6e6e6; padding:0.35em 0.6em">Wyniki</div>
+
+<hr style="border:0; border-top:0.99pt solid #000000; margin:0.75em 0;" data-odt-border="bottom" />
+
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-8-1"> 1</a></span>
+<span class="normal"><a href="#__codelineno-8-2"> 2</a></span>
+<span class="normal"><a href="#__codelineno-8-3"> 3</a></span>
+<span class="normal"><a href="#__codelineno-8-4"> 4</a></span>
+<span class="normal"><a href="#__codelineno-8-5"> 5</a></span>
+<span class="normal"><a href="#__codelineno-8-6"> 6</a></span>
+<span class="normal"><a href="#__codelineno-8-7"> 7</a></span>
+<span class="normal"><a href="#__codelineno-8-8"> 8</a></span>
+<span class="normal"><a href="#__codelineno-8-9"> 9</a></span>
+<span class="normal"><a href="#__codelineno-8-10">10</a></span>
+<span class="normal"><a href="#__codelineno-8-11">11</a></span>
+<span class="normal"><a href="#__codelineno-8-12">12</a></span>
+<span class="normal"><a href="#__codelineno-8-13">13</a></span>
+<span class="normal"><a href="#__codelineno-8-14">14</a></span>
+<span class="normal"><a href="#__codelineno-8-15">15</a></span>
+<span class="normal"><a href="#__codelineno-8-16">16</a></span>
+<span class="normal"><a href="#__codelineno-8-17">17</a></span>
+<span class="normal"><a href="#__codelineno-8-18">18</a></span>
+<span class="normal"><a href="#__codelineno-8-19">19</a></span>
+<span class="normal"><a href="#__codelineno-8-20">20</a></span>
+<span class="normal"><a href="#__codelineno-8-21">21</a></span>
+<span class="normal"><a href="#__codelineno-8-22">22</a></span>
+<span class="normal"><a href="#__codelineno-8-23">23</a></span>
+<span class="normal"><a href="#__codelineno-8-24">24</a></span>
+<span class="normal"><a href="#__codelineno-8-25">25</a></span>
+<span class="normal"><a href="#__codelineno-8-26">26</a></span>
+<span class="normal"><a href="#__codelineno-8-27">27</a></span>
+<span class="normal"><a href="#__codelineno-8-28">28</a></span>
+<span class="normal"><a href="#__codelineno-8-29">29</a></span>
+<span class="normal"><a href="#__codelineno-8-30">30</a></span>
+<span class="normal"><a href="#__codelineno-8-31">31</a></span>
+<span class="normal"><a href="#__codelineno-8-32">32</a></span>
+<span class="normal"><a href="#__codelineno-8-33">33</a></span>
+<span class="normal"><a href="#__codelineno-8-34">34</a></span>
+<span class="normal"><a href="#__codelineno-8-35">35</a></span>
+<span class="normal"><a href="#__codelineno-8-36">36</a></span>
+<span class="normal"><a href="#__codelineno-8-37">37</a></span>
+<span class="normal"><a href="#__codelineno-8-38">38</a></span>
+<span class="normal"><a href="#__codelineno-8-39">39</a></span>
+<span class="normal"><a href="#__codelineno-8-40">40</a></span>
+<span class="normal"><a href="#__codelineno-8-41">41</a></span>
+<span class="normal"><a href="#__codelineno-8-42">42</a></span>
+<span class="normal"><a href="#__codelineno-8-43">43</a></span>
+<span class="normal"><a href="#__codelineno-8-44">44</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-8-1" name="__codelineno-8-1"></a>Resultats(xyz1234abcd,^.*?(\d+).*?$)
+<a id="__codelineno-8-2" name="__codelineno-8-2"></a>(&#39;1234&#39;,)
+<a id="__codelineno-8-3" name="__codelineno-8-3"></a>
+<a id="__codelineno-8-4" name="__codelineno-8-4"></a>Resultats(12 34,^.*?(\d+).*?$)
+<a id="__codelineno-8-5" name="__codelineno-8-5"></a>(&#39;12&#39;,)
+<a id="__codelineno-8-6" name="__codelineno-8-6"></a>
+<a id="__codelineno-8-7" name="__codelineno-8-7"></a>Resultats(abcd,^.*?(\d+).*?$)
+<a id="__codelineno-8-8" name="__codelineno-8-8"></a>La chaine [abcd] ne correspond pas au modele [^.*?(\d+).*?$]
+<a id="__codelineno-8-9" name="__codelineno-8-9"></a>
+<a id="__codelineno-8-10" name="__codelineno-8-10"></a>Resultats(xyz1234abcd,^(.*?)(\d+)(.*?)$)
+<a id="__codelineno-8-11" name="__codelineno-8-11"></a>(&#39;xyz&#39;, &#39;1234&#39;, &#39;abcd&#39;)
+<a id="__codelineno-8-12" name="__codelineno-8-12"></a>
+<a id="__codelineno-8-13" name="__codelineno-8-13"></a>Resultats(12 34,^(.*?)(\d+)(.*?)$)
+<a id="__codelineno-8-14" name="__codelineno-8-14"></a>(&#39;&#39;, &#39;12&#39;, &#39; 34&#39;)
+<a id="__codelineno-8-15" name="__codelineno-8-15"></a>
+<a id="__codelineno-8-16" name="__codelineno-8-16"></a>Resultats(abcd,^(.*?)(\d+)(.*?)$)
+<a id="__codelineno-8-17" name="__codelineno-8-17"></a>La chaine [abcd] ne correspond pas au modele [^(.*?)(\d+)(.*?)$]
+<a id="__codelineno-8-18" name="__codelineno-8-18"></a>
+<a id="__codelineno-8-19" name="__codelineno-8-19"></a>Resultats(10/05/97,^\s*(\d\d)\/(\d\d)\/(\d\d)\s*$)
+<a id="__codelineno-8-20" name="__codelineno-8-20"></a>(&#39;10&#39;, &#39;05&#39;, &#39;97&#39;)
+<a id="__codelineno-8-21" name="__codelineno-8-21"></a>
+<a id="__codelineno-8-22" name="__codelineno-8-22"></a>Resultats( 04/04/01 ,^\s*(\d\d)\/(\d\d)\/(\d\d)\s*$)
+<a id="__codelineno-8-23" name="__codelineno-8-23"></a>(&#39;04&#39;, &#39;04&#39;, &#39;01&#39;)
+<a id="__codelineno-8-24" name="__codelineno-8-24"></a>
+<a id="__codelineno-8-25" name="__codelineno-8-25"></a>Resultats(5/1/01,^\s*(\d\d)\/(\d\d)\/(\d\d)\s*$)
+<a id="__codelineno-8-26" name="__codelineno-8-26"></a>La chaine [5/1/01] ne correspond pas au modele [^\s*(\d\d)\/(\d\d)\/(\d\d)\s*$]
+<a id="__codelineno-8-27" name="__codelineno-8-27"></a>
+<a id="__codelineno-8-28" name="__codelineno-8-28"></a>Resultats(187.8,^\s*([+|-]?)\s*(\d+\.\d*|\.\d+|\d+)\s*$)
+<a id="__codelineno-8-29" name="__codelineno-8-29"></a>(&#39;&#39;, &#39;187.8&#39;)
+<a id="__codelineno-8-30" name="__codelineno-8-30"></a>
+<a id="__codelineno-8-31" name="__codelineno-8-31"></a>Resultats(-0.6,^\s*([+|-]?)\s*(\d+\.\d*|\.\d+|\d+)\s*$)
+<a id="__codelineno-8-32" name="__codelineno-8-32"></a>(&#39;-&#39;, &#39;0.6&#39;)
+<a id="__codelineno-8-33" name="__codelineno-8-33"></a>
+<a id="__codelineno-8-34" name="__codelineno-8-34"></a>Resultats(4,^\s*([+|-]?)\s*(\d+\.\d*|\.\d+|\d+)\s*$)
+<a id="__codelineno-8-35" name="__codelineno-8-35"></a>(&#39;&#39;, &#39;4&#39;)
+<a id="__codelineno-8-36" name="__codelineno-8-36"></a>
+<a id="__codelineno-8-37" name="__codelineno-8-37"></a>Resultats(.6,^\s*([+|-]?)\s*(\d+\.\d*|\.\d+|\d+)\s*$)
+<a id="__codelineno-8-38" name="__codelineno-8-38"></a>(&#39;&#39;, &#39;.6&#39;)
+<a id="__codelineno-8-39" name="__codelineno-8-39"></a>
+<a id="__codelineno-8-40" name="__codelineno-8-40"></a>Resultats(4.,^\s*([+|-]?)\s*(\d+\.\d*|\.\d+|\d+)\s*$)
+<a id="__codelineno-8-41" name="__codelineno-8-41"></a>(&#39;&#39;, &#39;4.&#39;)
+<a id="__codelineno-8-42" name="__codelineno-8-42"></a>
+<a id="__codelineno-8-43" name="__codelineno-8-43"></a>Resultats( + 4,^\s*([+|-]?)\s*(\d+\.\d*|\.\d+|\d+)\s*$)
+<a id="__codelineno-8-44" name="__codelineno-8-44"></a>(&#39;+&#39;, &#39;4&#39;)
+</code></pre></div></td></tr></table></div>
+<p><span id="refheading382622423505" name="refheading382622423505" class="odt-bookmark-anchor"></span></p>
+<h2 id="36-sposob-przekazywania-parametrow-funkcji">3.6. <span style="color: #4f81bd">Sposób przekazywania parametrów funkcji</span></h2>
+<hr style="border:0; border-top:0.99pt solid #000000; margin:0.75em 0;" data-odt-border="top" />
+<div style="margin:0 0 0.75em 0; background-color:#e6e6e6; padding:0.35em 0.6em">Program (bases_10)</div>
+
+<hr style="border:0; border-top:0.99pt solid #000000; margin:0.75em 0;" data-odt-border="bottom" />
+
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
+<span class="odt-code-line"><span class="odt-code-line-content"># -*- coding=utf-8 -*-</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span> f1<span style="color:#008080">(</span>a<span style="color:#008080">):</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    a<span style="color:#008080">=</span>2</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span> f2<span style="color:#008080">(</span>a<span style="color:#008080">,</span>b<span style="color:#008080">):</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    a<span style="color:#008080">=</span>2</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    b<span style="color:#008080">=</span>3</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">return</span> <span style="color:#008080">(</span>a<span style="color:#008080">,</span>b<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># ------------------------ main</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">x<span style="color:#008080">=</span>1</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">f1<span style="color:#008080">(</span>x<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">print</span> <span style="color:#a31515">&quot;x=%s&quot;</span> <span style="color:#008080">%</span> <span style="color:#008080">(</span>x<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">(</span>x<span style="color:#008080">,</span>y<span style="color:#008080">)=(-</span>1<span style="color:#008080">,-</span>1<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">(</span>x<span style="color:#008080">,</span>y<span style="color:#008080">)=</span>f2<span style="color:#008080">(</span>x<span style="color:#008080">,</span>y<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">print</span> <span style="color:#a31515">&quot;x=%s, y=%s&quot;</span> <span style="color:#008080">%</span> <span style="color:#008080">(</span>x<span style="color:#008080">,</span>y<span style="color:#008080">)</span></span></span>
+</code></pre></div>
+
+<hr style="border:0; border-top:0.99pt solid #000000; margin:0.75em 0;" data-odt-border="top" />
+<div style="margin:0 0 0.75em 0; background-color:#e6e6e6; padding:0.35em 0.6em">Wyniki</div>
+
+<hr style="border:0; border-top:0.99pt solid #000000; margin:0.75em 0;" data-odt-border="bottom" />
+
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-9-1">1</a></span>
+<span class="normal"><a href="#__codelineno-9-2">2</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-9-1" name="__codelineno-9-1"></a>x=1
+<a id="__codelineno-9-2" name="__codelineno-9-2"></a>x=2, y=3
+</code></pre></div></td></tr></table></div>
+<p>Uwagi:</p>
+<ul>
+<li>w języku Python wszystko jest obiektem. Niektóre obiekty są określane jako „niezmienne”: nie można ich modyfikować. Dotyczy to liczb, ciągów znaków i krotek. Gdy obiekty języka Python są przekazywane jako parametry do funkcji, przekazywane są ich odwołania, chyba że obiekty te są „niezmienne” – w takim przypadku przekazywana jest wartość obiektu;</li>
+<li>funkcje <em>f1</em> (wiersz 3) i <em>f2</em> (wiersz 6) mają na celu zilustrowanie przekazywania parametru wyjściowego. Chcemy, aby rzeczywisty parametr funkcji został przez nią zmodyfikowany;</li>
+<li>wiersze 3–4: funkcja <em>f1</em> modyfikuje swój parametr formalny a. Chcemy sprawdzić, czy parametr rzeczywisty również zostanie zmodyfikowany.</li>
+<li>wiersze 12–13: parametrem rzeczywistym jest <em>x=1</em>. Wynik z wiersza 1 pokazuje, że parametr rzeczywisty nie ulega zmianie. Zatem parametr rzeczywisty <strong>x</strong> i parametr formalny <strong>a</strong> to <strong>dwa różne obiekty;</strong></li>
+<li>wiersze 6–9: funkcja <em>f2</em> modyfikuje swoje parametry formalne <strong>a</strong> i <strong>b</strong>, a następnie zwraca je jako wyniki;</li>
+<li>wiersze 15–16: do <em>funkcji f2</em> przekazywane są parametry rzeczywiste (x, y), a wynik funkcji <em>f2</em> jest zapisywany w (x, y). Wiersz 2 wyników pokazuje, że parametry rzeczywiste (x, y) zostały zmodyfikowane.</li>
+</ul>
+<p>Wniosek jest taki, że gdy obiekty „niezmienne” są parametrami wyjściowymi, muszą one stanowić część wyników zwracanych przez funkcję.</p>
+<p><span id="refheading382642423505" name="refheading382642423505" class="odt-bookmark-anchor"></span></p>
+<h2 id="37-pliki-tekstowe">3.7. <span style="color: #4f81bd">Pliki tekstowe</span></h2>
+<hr style="border:0; border-top:0.99pt solid #000000; margin:0.75em 0;" data-odt-border="top" />
+<div style="margin:0 0 0.75em 0; background-color:#e6e6e6; padding:0.35em 0.6em">Program (bases_11)</div>
+
+<hr style="border:0; border-top:0.99pt solid #000000; margin:0.75em 0;" data-odt-border="bottom" />
+
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
+<span class="odt-code-line"><span class="odt-code-line-content"># -*- coding=utf-8 -*-</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span> sys</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># sekwencyjne przetwarzanie pliku tekstowego</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># plik ten składa się z wierszy o postaci login:pwd:uid:gid:infos:dir:shell</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># każdy wiersz jest umieszczany w słowniku w postaci login =&gt; [uid,gid,infos,dir,shell]</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># --------------------------------------------------------------------------</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span> afficheInfos<span style="color:#008080">(</span>dico<span style="color:#008080">,</span>cle<span style="color:#008080">):</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    # wyświetla wartość powiązaną z kluczem w słowniku „dico”, jeśli istnieje</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    valeur<span style="color:#008080">=</span>None</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">if</span> dico<span style="color:#0000ff">.</span>has_key<span style="color:#008080">(</span>cle<span style="color:#008080">):</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        valeur<span style="color:#008080">=</span>dico<span style="color:#008080">[</span>cle<span style="color:#008080">]</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">if</span> <span style="color:#a31515">&#x27;list&#x27;</span> <span style="color:#0000ff">in</span> str<span style="color:#008080">(</span>type<span style="color:#008080">(</span>valeur<span style="color:#008080">)):</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">print</span> <span style="color:#a31515">&quot;[{0},{1}]&quot;</span><span style="color:#0000ff">.</span>format<span style="color:#008080">(</span>cle<span style="color:#008080">,</span><span style="color:#a31515">&quot;:&quot;</span><span style="color:#0000ff">.</span>join<span style="color:#008080">(</span>valeur<span style="color:#008080">))</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">else</span><span style="color:#008080">:</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        # klucz nie występuje w słowniku „dico”</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">print</span> <span style="color:#a31515">&quot;la cle [{0}] n&#x27;existe pas&quot;</span><span style="color:#0000ff">.</span>format<span style="color:#008080">(</span>cle<span style="color:#008080">)</span>           </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span> cutNewLineChar<span style="color:#008080">(</span>ligne<span style="color:#008080">):</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    # usuwa się znak końca linii, jeśli istnieje</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    l<span style="color:#008080">=</span>len<span style="color:#008080">(</span>ligne<span style="color:#008080">);</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">while</span><span style="color:#008080">(</span>ligne<span style="color:#008080">[</span>l<span style="color:#008080">-</span>1<span style="color:#008080">]==</span><span style="color:#a31515">&quot;\n&quot;</span> <span style="color:#0000ff">or</span> ligne<span style="color:#008080">[</span>l<span style="color:#008080">-</span>1<span style="color:#008080">]==</span><span style="color:#a31515">&quot;\r&quot;</span><span style="color:#008080">):</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        l<span style="color:#008080">-=</span>1</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">return</span><span style="color:#008080">(</span>ligne<span style="color:#008080">[</span>0<span style="color:#008080">:</span>l<span style="color:#008080">]);</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># ustala się nazwę pliku</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">INFOS<span style="color:#008080">=</span><span style="color:#a31515">&quot;infos.txt&quot;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># otwiera się go w trybie tworzenia</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">try</span><span style="color:#008080">:</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    fic<span style="color:#008080">=</span>open<span style="color:#008080">(</span>INFOS<span style="color:#008080">,</span><span style="color:#a31515">&quot;w&quot;</span><span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">except</span><span style="color:#008080">:</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">print</span> <span style="color:#a31515">&quot;Erreur d&#x27;ouverture du fichier INFOS en écriture\n&quot;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    sys<span style="color:#0000ff">.</span>exit<span style="color:#008080">()</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># generuje się dowolną treść</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">for</span> i <span style="color:#0000ff">in</span> range<span style="color:#008080">(</span>1<span style="color:#008080">,</span>101<span style="color:#008080">):</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    ligne<span style="color:#008080">=</span><span style="color:#a31515">&quot;login%s:pwd%s:uid%s:gid%s:infos%s:dir%s:shell%s&quot;</span> <span style="color:#008080">%</span> <span style="color:#008080">(</span>i<span style="color:#008080">,</span>i<span style="color:#008080">,</span>i<span style="color:#008080">,</span>i<span style="color:#008080">,</span>i<span style="color:#008080">,</span>i<span style="color:#008080">,</span>i<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    fic<span style="color:#0000ff">.</span>write<span style="color:#008080">(</span>ligne<span style="color:#008080">+</span><span style="color:#a31515">&quot;\n&quot;</span><span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># plik zostaje zamknięty</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">fic<span style="color:#0000ff">.</span>close<span style="color:#008080">()</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># otwieramy go w trybie odczytu</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">try</span><span style="color:#008080">:</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    fic<span style="color:#008080">=</span>open<span style="color:#008080">(</span>INFOS<span style="color:#008080">,</span><span style="color:#a31515">&quot;r&quot;</span><span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">except</span><span style="color:#008080">:</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">print</span> <span style="color:#a31515">&quot;Erreur d&#x27;ouverture du fichier INFOS en écriture\n&quot;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    sys<span style="color:#0000ff">.</span>exit<span style="color:#008080">()</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># słownik jest początkowo pusty</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">dico<span style="color:#008080">={}</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># odczyt linii  </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">ligne<span style="color:#008080">=</span>fic<span style="color:#0000ff">.</span>readline<span style="color:#008080">()</span>  </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">while</span><span style="color:#008080">(</span>ligne<span style="color:#008080">!=</span><span style="color:#a31515">&#x27;&#x27;</span><span style="color:#008080">):</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    # usuwamy znak końca linii</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    ligne<span style="color:#008080">=</span>cutNewLineChar<span style="color:#008080">(</span>ligne<span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    # wpisujemy wiersz do tablicy</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    infos<span style="color:#008080">=</span>ligne<span style="color:#0000ff">.</span>split<span style="color:#008080">(</span><span style="color:#a31515">&quot;:&quot;</span><span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    # pobieranie loginu</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    login<span style="color:#008080">=</span>infos<span style="color:#008080">[</span>0<span style="color:#008080">]</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    # usuwamy dwa pierwsze elementy [login,pwd]</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    infos<span style="color:#008080">[</span>0<span style="color:#008080">:</span>2<span style="color:#008080">]=[]</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    # tworzymy wpis w słowniku</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    dico<span style="color:#008080">[</span>login<span style="color:#008080">]=</span>infos</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    # odczyt wiersza  </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    ligne<span style="color:#008080">=</span>fic<span style="color:#0000ff">.</span>readline<span style="color:#008080">()</span>  </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># zamykamy plik</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">fic<span style="color:#0000ff">.</span>close<span style="color:#008080">()</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># przetwarzanie słownika</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">afficheInfos<span style="color:#008080">(</span>dico<span style="color:#008080">,</span><span style="color:#a31515">&quot;login10&quot;</span><span style="color:#008080">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">afficheInfos<span style="color:#008080">(</span>dico<span style="color:#008080">,</span><span style="color:#a31515">&quot;X&quot;</span><span style="color:#008080">)</span></span></span>
+</code></pre></div>
+
+<p>Uwagi:</p>
+<ul>
+<li>wiersz 37: w celu zakończenia skryptu w środku kodu.</li>
+</ul>
+<hr style="border:0; border-top:0.99pt solid #000000; margin:0.75em 0;" data-odt-border="top" />
+<div style="margin:0 0 0.75em 0; background-color:#e6e6e6; padding:0.35em 0.6em">Wyniki</div>
+
+<hr style="border:0; border-top:0.99pt solid #000000; margin:0.75em 0;" data-odt-border="bottom" />
+<p>Plik infos.txt:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a>login0:pwd0:uid0:gid0:infos0:dir0:shell0
+<a id="__codelineno-10-2" name="__codelineno-10-2" href="#__codelineno-10-2"></a>login1:pwd1:uid1:gid1:infos1:dir1:shell1
+<a id="__codelineno-10-3" name="__codelineno-10-3" href="#__codelineno-10-3"></a>login2:pwd2:uid2:gid2:infos2:dir2:shell2
+<a id="__codelineno-10-4" name="__codelineno-10-4" href="#__codelineno-10-4"></a>...
+<a id="__codelineno-10-5" name="__codelineno-10-5" href="#__codelineno-10-5"></a>login98:pwd98:uid98:gid98:infos98:dir98:shell98
+<a id="__codelineno-10-6" name="__codelineno-10-6" href="#__codelineno-10-6"></a>login99:pwd99:uid99:gid99:infos99:dir99:shell99
+</code></pre></div>
+<p>Wyniki na ekranie:</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-11-1">1</a></span>
+<span class="normal"><a href="#__codelineno-11-2">2</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-11-1" name="__codelineno-11-1"></a>[login10,uid10:gid10:infos10:dir10:shell10]
+<a id="__codelineno-11-2" name="__codelineno-11-2"></a>la cle [X] n&#39;existe pas
+</code></pre></div></td></tr></table></div>
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner">
+
+      <div>
+        <a href="https://stahe.github.io" target="_blank">
+          https://stahe.github.io
+        </a>
+        <br>
+        Ten kurs-samouczek, napisany przez <strong>Serge'a Tahé</strong>, jest udostępniany publicznie na warunkach licencji
+        <em>Creative Commons Uznanie autorstwa – Bez wykorzystania komercyjnego –
+        Na tych samych warunkach 3.0 bez zmian</em>.
+
+      </div>
+
+    </div>
+  </div>
+
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": ".", "features": ["navigation.sections", "navigation.indexes", "navigation.expand", "toc.integrate", "navigation.top"], "search": "assets/javascripts/workers/search.7a47a382.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="assets/javascripts/bundle.e71a0d61.min.js"></script>
+      
+        <script src="javascripts/focus.js"></script>
+      
+    
+  </body>
+</html>
